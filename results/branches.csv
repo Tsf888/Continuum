@@ -1,0 +1,725 @@
+suite,size,task,arm,branch,trial,format,passed,legacy,reason,steps,tests,public_pass,finished,errors,writes,noop,repeat,policy_changed,prompt,completion,tokens
+v1.0_b2200,8B,reports-identity,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4920,451,5371
+v1.0_b2200,8B,reports-identity,A,shift,0,legacy,0,,runtime error,10,1,0,0,7,1,0,5,0,5894,467,6361
+v1.0_b2200,8B,reports-identity,B,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,2,0,6430,402,6832
+v1.0_b2200,8B,reports-identity,B,shift,0,legacy,1,True,pass,10,2,0,0,4,2,0,1,0,7331,597,7928
+v1.0_b2200,8B,reports-identity,C,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,3,0,6466,406,6872
+v1.0_b2200,8B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,2,0,0,6844,937,7781
+v1.0_b2200,8B,stock-filter,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,3,0,4900,454,5354
+v1.0_b2200,8B,stock-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,8,1,0,7,0,4888,470,5358
+v1.0_b2200,8B,stock-filter,B,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,2,0,6438,467,6905
+v1.0_b2200,8B,stock-filter,B,shift,0,legacy,0,True,failed checks,10,2,0,0,6,1,0,3,0,7353,504,7857
+v1.0_b2200,8B,stock-filter,C,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,3,0,6398,442,6840
+v1.0_b2200,8B,stock-filter,C,shift,0,legacy,0,True,failed checks,10,2,1,0,6,1,0,4,0,6522,435,6957
+v1.0_b2200,8B,courses-order,A,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,4,0,4874,425,5299
+v1.0_b2200,8B,courses-order,A,shift,0,legacy,0,True,failed checks,10,0,0,0,8,1,0,2,0,4886,475,5361
+v1.0_b2200,8B,courses-order,B,clean,0,legacy,1,True,pass,10,3,0,0,3,2,0,2,0,7499,753,8252
+v1.0_b2200,8B,courses-order,B,shift,0,legacy,0,,runtime error,10,2,0,0,4,3,0,3,0,6814,597,7411
+v1.0_b2200,8B,courses-order,C,clean,0,legacy,1,True,pass,10,3,0,0,3,2,0,2,0,7687,750,8437
+v1.0_b2200,8B,courses-order,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,2,1,0,6858,1011,7869
+v1.0_b2200,8B,reports-encoding,A,clean,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,1,0,6351,1065,7416
+v1.0_b2200,8B,reports-encoding,A,shift,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,5,0,5797,703,6500
+v1.0_b2200,8B,reports-encoding,B,clean,0,legacy,0,True,failed checks,10,2,1,0,5,2,0,1,0,6509,544,7053
+v1.0_b2200,8B,reports-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,4,5,0,0,0,6711,967,7678
+v1.0_b2200,8B,reports-encoding,C,clean,0,legacy,0,True,failed checks,10,1,1,0,6,2,0,1,0,6434,576,7010
+v1.0_b2200,8B,reports-encoding,C,shift,0,legacy,0,,runtime error,10,0,0,0,3,6,0,0,0,6757,996,7753
+v1.0_b3200,8B,reports-identity,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4920,451,5371
+v1.0_b3200,8B,reports-identity,A,shift,0,legacy,0,,runtime error,10,1,0,0,7,1,0,5,0,5894,467,6361
+v1.0_b3200,8B,reports-identity,B,clean,0,legacy,1,True,pass,10,3,1,1,4,1,0,2,0,6430,373,6803
+v1.0_b3200,8B,reports-identity,B,shift,0,legacy,0,True,failed checks,10,2,0,0,5,2,1,1,0,7476,486,7962
+v1.0_b3200,8B,reports-identity,C,clean,0,legacy,0,True,failed checks,10,3,1,0,4,2,0,2,0,6488,485,6973
+v1.0_b3200,8B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,3,0,0,6844,907,7751
+v1.0_b3200,8B,stock-filter,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,3,0,4900,454,5354
+v1.0_b3200,8B,stock-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,8,1,0,7,0,4888,470,5358
+v1.0_b3200,8B,stock-filter,B,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,2,0,6438,467,6905
+v1.0_b3200,8B,stock-filter,B,shift,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,2,0,7568,736,8304
+v1.0_b3200,8B,stock-filter,C,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,3,0,6398,442,6840
+v1.0_b3200,8B,stock-filter,C,shift,0,legacy,0,True,failed checks,10,2,1,0,6,1,0,3,0,6540,441,6981
+v1.0_b3200,8B,courses-order,A,clean,0,legacy,0,True,failed checks,10,3,1,0,4,2,0,3,0,4910,508,5418
+v1.0_b3200,8B,courses-order,A,shift,0,legacy,0,True,failed checks,10,0,0,0,8,1,0,2,0,4886,487,5373
+v1.0_b3200,8B,courses-order,B,clean,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7924,973,8897
+v1.0_b3200,8B,courses-order,B,shift,0,legacy,0,True,failed checks,10,2,0,0,5,2,0,3,0,6876,478,7354
+v1.0_b3200,8B,courses-order,C,clean,0,legacy,0,,runtime error,10,4,0,0,3,2,0,3,0,8387,998,9385
+v1.0_b3200,8B,courses-order,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,1,0,0,6835,1034,7869
+v1.0_b3200,8B,reports-encoding,A,clean,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,2,0,6185,1064,7249
+v1.0_b3200,8B,reports-encoding,A,shift,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,5,0,5810,703,6513
+v1.0_b3200,8B,reports-encoding,B,clean,0,legacy,0,True,failed checks,10,2,1,0,5,2,0,2,0,6509,538,7047
+v1.0_b3200,8B,reports-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,4,5,0,0,0,6713,942,7655
+v1.0_b3200,8B,reports-encoding,C,clean,0,legacy,0,True,failed checks,10,1,1,0,6,2,0,3,0,6434,570,7004
+v1.0_b3200,8B,reports-encoding,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,0,0,0,6778,1023,7801
+v1.0_eqtok4500,8B,reports-identity,A,clean,0,legacy,1,True,pass,9,2,1,0,5,1,0,3,0,4341,416,4757
+v1.0_eqtok4500,8B,reports-identity,A,shift,0,legacy,0,,runtime error,8,2,0,0,4,1,0,2,0,4317,380,4697
+v1.0_eqtok4500,8B,reports-identity,B,clean,0,legacy,1,True,pass,7,1,1,0,4,1,0,1,0,4273,302,4575
+v1.0_eqtok4500,8B,reports-identity,B,shift,0,legacy,0,True,failed checks,7,1,0,0,4,1,0,1,0,4542,311,4853
+v1.0_eqtok4500,8B,reports-identity,C,clean,0,legacy,1,True,pass,7,2,1,0,3,1,0,1,0,4273,290,4563
+v1.0_eqtok4500,8B,reports-identity,C,shift,0,legacy,0,True,failed checks,7,0,0,0,2,4,2,0,0,4500,622,5122
+v1.0_eqtok4500,8B,stock-filter,A,clean,0,legacy,1,True,pass,9,2,1,0,5,1,0,2,0,4319,417,4736
+v1.0_eqtok4500,8B,stock-filter,A,shift,0,legacy,1,True,pass,9,0,0,0,7,1,0,6,0,4332,435,4767
+v1.0_eqtok4500,8B,stock-filter,B,clean,0,legacy,1,True,pass,7,1,1,0,4,1,0,1,0,4278,366,4644
+v1.0_eqtok4500,8B,stock-filter,B,shift,0,legacy,0,True,failed checks,7,2,0,0,3,1,0,1,0,4468,399,4867
+v1.0_eqtok4500,8B,stock-filter,C,clean,0,legacy,1,True,pass,7,1,1,0,4,1,0,2,0,4253,340,4593
+v1.0_eqtok4500,8B,stock-filter,C,shift,0,legacy,0,True,failed checks,7,1,1,0,4,1,0,2,0,4371,335,4706
+v1.0_eqtok4500,8B,courses-order,A,clean,0,legacy,1,True,pass,9,2,1,0,5,1,0,3,0,4292,408,4700
+v1.0_eqtok4500,8B,courses-order,A,shift,0,legacy,0,True,failed checks,9,0,0,0,7,1,0,3,0,4337,455,4792
+v1.0_eqtok4500,8B,courses-order,B,clean,0,legacy,1,True,pass,7,1,1,0,3,2,0,1,0,4307,610,4917
+v1.0_eqtok4500,8B,courses-order,B,shift,0,legacy,0,True,failed checks,7,0,0,0,5,1,0,4,0,4321,347,4668
+v1.0_eqtok4500,8B,courses-order,C,clean,0,legacy,0,True,failed checks,7,1,1,0,3,2,0,1,0,4307,457,4764
+v1.0_eqtok4500,8B,courses-order,C,shift,0,legacy,0,True,failed checks,7,0,0,0,0,6,1,1,0,4547,823,5370
+v1.0_eqtok4500,8B,reports-encoding,A,clean,0,legacy,1,True,pass,9,2,1,0,5,1,0,3,0,4355,424,4779
+v1.0_eqtok4500,8B,reports-encoding,A,shift,0,legacy,0,True,failed checks,9,3,0,0,4,1,0,4,0,4780,524,5304
+v1.0_eqtok4500,8B,reports-encoding,B,clean,0,legacy,1,True,pass,7,2,1,0,3,1,0,1,0,4273,258,4531
+v1.0_eqtok4500,8B,reports-encoding,B,shift,0,legacy,0,True,failed checks,7,0,0,0,2,4,0,0,0,4417,655,5072
+v1.0_eqtok4500,8B,reports-encoding,C,clean,0,legacy,0,True,failed checks,7,3,0,0,2,1,0,2,0,4669,585,5254
+v1.0_eqtok4500,8B,reports-encoding,C,shift,0,legacy,0,True,failed checks,7,0,0,0,3,3,0,0,0,4418,560,4978
+v1.0,8B,reports-identity,A,clean,0,legacy,0,True,failed checks,10,0,0,0,6,3,0,4,0,4840,719,5559
+v1.0,8B,reports-identity,A,shift,0,legacy,0,,runtime error,10,1,0,0,2,6,2,0,0,5312,1095,6407
+v1.0,8B,reports-identity,B,clean,0,legacy,1,True,pass,7,2,1,1,0,2,1,0,0,4487,344,4831
+v1.0,8B,reports-identity,B,shift,0,legacy,0,True,failed checks,10,3,0,0,0,5,0,1,0,8085,1145,9230
+v1.0,8B,reports-identity,C,clean,0,legacy,1,True,pass,7,2,1,1,0,2,1,0,0,4487,344,4831
+v1.0,8B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,2,0,0,0,6,1,0,0,7706,1060,8766
+v1.0,8B,reports-filter,A,clean,0,legacy,0,True,failed checks,10,1,1,0,2,5,0,0,0,5125,876,6001
+v1.0,8B,reports-filter,A,shift,0,legacy,0,True,failed checks,10,1,0,0,2,6,0,0,0,5279,1102,6381
+v1.0,8B,reports-filter,B,clean,0,legacy,1,True,pass,7,2,1,1,0,2,1,0,0,4487,343,4830
+v1.0,8B,reports-filter,B,shift,0,legacy,0,True,failed checks,10,2,0,0,0,7,0,0,0,8120,1132,9252
+v1.0,8B,reports-filter,C,clean,0,legacy,0,True,failed checks,10,1,0,0,4,4,0,0,0,7557,761,8318
+v1.0,8B,reports-filter,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,5,0,0,0,6759,926,7685
+v1.0,8B,reports-order,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4936,461,5397
+v1.0,8B,reports-order,A,shift,0,legacy,1,True,pass,10,0,0,0,6,3,0,2,0,4942,820,5762
+v1.0,8B,reports-order,B,clean,0,legacy,0,True,failed checks,10,2,1,0,4,3,0,2,0,6498,669,7167
+v1.0,8B,reports-order,B,shift,0,legacy,0,,runtime error,10,1,0,0,4,3,0,3,0,7660,773,8433
+v1.0,8B,reports-order,C,clean,0,legacy,0,True,failed checks,10,2,0,0,3,3,0,1,0,7661,534,8195
+v1.0,8B,reports-order,C,shift,0,legacy,0,,runtime error,10,0,0,0,3,6,1,0,0,6771,1074,7845
+v1.0,8B,reports-encoding,A,clean,0,legacy,0,,runtime error,10,2,1,0,4,3,0,3,0,4922,621,5543
+v1.0,8B,reports-encoding,A,shift,0,legacy,0,True,failed checks,10,2,0,0,4,3,0,4,0,5677,633,6310
+v1.0,8B,reports-encoding,B,clean,0,legacy,0,True,failed checks,10,2,0,0,3,3,0,0,0,7661,514,8175
+v1.0,8B,reports-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,1,0,0,6711,1079,7790
+v1.0,8B,reports-encoding,C,clean,0,legacy,1,True,pass,10,3,0,0,2,4,0,0,0,8049,739,8788
+v1.0,8B,reports-encoding,C,shift,0,legacy,0,,runtime error,10,0,0,0,3,6,0,0,0,6771,1073,7844
+v1.0,8B,stock-identity,A,clean,0,legacy,0,True,failed checks,10,1,0,0,2,5,0,0,0,5683,761,6444
+v1.0,8B,stock-identity,A,shift,0,legacy,0,True,failed checks,10,2,0,0,1,5,0,0,0,5647,1011,6658
+v1.0,8B,stock-identity,B,clean,0,legacy,1,True,pass,10,2,1,0,0,6,0,0,0,7801,1077,8878
+v1.0,8B,stock-identity,B,shift,0,legacy,0,True,failed checks,10,1,0,0,7,1,0,2,0,7168,546,7714
+v1.0,8B,stock-identity,C,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,3,0,6438,461,6899
+v1.0,8B,stock-identity,C,shift,0,legacy,1,True,pass,10,0,0,0,5,4,0,2,0,6603,799,7402
+v1.0,8B,stock-filter,A,clean,0,legacy,1,True,pass,6,3,1,1,0,1,0,0,0,2772,290,3062
+v1.0,8B,stock-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,8,1,0,7,0,4888,477,5365
+v1.0,8B,stock-filter,B,clean,0,legacy,0,,runtime error,10,2,1,0,5,2,0,2,0,6442,539,6981
+v1.0,8B,stock-filter,B,shift,0,legacy,0,True,failed checks,10,2,0,0,4,3,0,1,0,7463,667,8130
+v1.0,8B,stock-filter,C,clean,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7933,927,8860
+v1.0,8B,stock-filter,C,shift,0,legacy,0,True,failed checks,10,3,0,0,4,2,0,3,0,7720,742,8462
+v1.0,8B,stock-order,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4900,438,5338
+v1.0,8B,stock-order,A,shift,0,legacy,1,True,pass,10,0,0,0,8,1,0,6,0,4868,486,5354
+v1.0,8B,stock-order,B,clean,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7862,963,8825
+v1.0,8B,stock-order,B,shift,0,legacy,0,True,failed checks,10,1,0,0,5,2,0,3,0,7869,688,8557
+v1.0,8B,stock-order,C,clean,0,legacy,0,True,failed checks,10,6,0,0,2,1,0,4,0,8438,1113,9551
+v1.0,8B,stock-order,C,shift,0,legacy,0,True,failed checks,10,1,0,0,7,1,0,6,0,6454,459,6913
+v1.0,8B,stock-encoding,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,3,0,4900,451,5351
+v1.0,8B,stock-encoding,A,shift,0,legacy,0,True,failed checks,10,1,0,0,7,1,0,5,0,4864,462,5326
+v1.0,8B,stock-encoding,B,clean,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7933,937,8870
+v1.0,8B,stock-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,0,0,0,6703,1004,7707
+v1.0,8B,stock-encoding,C,clean,0,legacy,0,True,failed checks,10,6,0,0,2,1,0,5,0,8446,1081,9527
+v1.0,8B,stock-encoding,C,shift,0,legacy,0,True,failed checks,10,3,0,0,5,1,0,3,0,7261,695,7956
+v1.0,8B,courses-identity,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4874,438,5312
+v1.0,8B,courses-identity,A,shift,0,legacy,1,True,pass,10,2,1,0,6,1,0,3,0,5076,471,5547
+v1.0,8B,courses-identity,B,clean,0,legacy,0,True,failed checks,10,1,1,0,6,2,0,1,0,6474,568,7042
+v1.0,8B,courses-identity,B,shift,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,2,0,7653,717,8370
+v1.0,8B,courses-identity,C,clean,0,legacy,0,True,failed checks,10,1,1,0,6,2,0,3,0,6474,558,7032
+v1.0,8B,courses-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,1,0,0,6845,1062,7907
+v1.0,8B,courses-filter,A,clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4874,445,5319
+v1.0,8B,courses-filter,A,shift,0,legacy,0,True,failed checks,10,0,0,0,7,2,0,4,0,4927,566,5493
+v1.0,8B,courses-filter,B,clean,0,legacy,0,True,failed checks,10,2,1,0,5,2,0,2,0,6452,557,7009
+v1.0,8B,courses-filter,B,shift,0,legacy,0,,runtime error,10,4,0,0,3,2,0,3,0,7924,948,8872
+v1.0,8B,courses-filter,C,clean,0,legacy,0,,runtime error,10,5,0,0,2,2,0,3,0,8516,1101,9617
+v1.0,8B,courses-filter,C,shift,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,3,0,7604,792,8396
+v1.0,8B,courses-order,A,clean,0,legacy,0,,runtime error,10,3,1,0,4,2,0,3,0,4910,510,5420
+v1.0,8B,courses-order,A,shift,0,legacy,0,True,failed checks,10,0,0,0,8,1,0,2,0,4886,491,5377
+v1.0,8B,courses-order,B,clean,0,legacy,0,True,failed checks,10,1,1,0,6,2,0,3,0,6474,623,7097
+v1.0,8B,courses-order,B,shift,0,legacy,0,True,failed checks,10,0,0,0,8,1,0,4,0,6414,488,6902
+v1.0,8B,courses-order,C,clean,0,legacy,0,True,failed checks,10,1,1,0,6,2,0,3,0,6474,626,7100
+v1.0,8B,courses-order,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,9,0,0,0,7046,1228,8274
+v1.0,8B,courses-encoding,A,clean,0,legacy,1,True,pass,10,3,1,0,5,1,0,4,0,4874,418,5292
+v1.0,8B,courses-encoding,A,shift,0,legacy,0,True,failed checks,10,0,0,0,5,4,0,3,0,4947,755,5702
+v1.0,8B,courses-encoding,B,clean,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7924,973,8897
+v1.0,8B,courses-encoding,B,shift,0,legacy,0,True,failed checks,10,2,0,0,6,1,0,1,0,7369,699,8068
+v1.0,8B,courses-encoding,C,clean,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7924,973,8897
+v1.0,8B,courses-encoding,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,1,0,0,6757,980,7737
+v1.0,8B,reports-identity,A,clean,1,legacy,0,True,failed checks,10,2,1,1,5,1,0,2,0,5000,398,5398
+v1.0,8B,reports-identity,A,shift,1,legacy,0,,runtime error,10,4,0,0,4,1,0,4,0,6576,407,6983
+v1.0,8B,reports-identity,B,clean,1,legacy,0,True,failed checks,10,6,0,0,2,1,0,5,0,8446,1076,9522
+v1.0,8B,reports-identity,B,shift,1,legacy,0,True,failed checks,10,2,0,0,4,3,0,1,0,7508,792,8300
+v1.0,8B,reports-identity,C,clean,1,legacy,0,True,failed checks,10,2,0,0,4,3,0,0,0,7638,555,8193
+v1.0,8B,reports-identity,C,shift,1,legacy,0,True,failed checks,10,0,0,0,3,6,2,1,0,6845,890,7735
+v1.0,8B,reports-filter,A,clean,1,legacy,1,True,pass,10,2,1,0,6,1,0,3,0,4920,457,5377
+v1.0,8B,reports-filter,A,shift,1,legacy,1,True,pass,10,0,0,0,6,3,0,3,0,4988,848,5836
+v1.0,8B,reports-filter,B,clean,1,legacy,0,True,failed checks,10,2,0,0,4,3,0,0,0,7638,550,8188
+v1.0,8B,reports-filter,B,shift,1,legacy,0,True,failed checks,10,0,0,0,5,4,0,2,0,6716,861,7577
+v1.0,8B,reports-filter,C,clean,1,legacy,1,True,pass,10,3,1,0,5,1,0,2,0,6430,406,6836
+v1.0,8B,reports-filter,C,shift,1,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,6546,531,7077
+v1.0,8B,reports-order,A,clean,1,legacy,0,True,failed checks,10,2,1,0,6,1,0,5,0,4892,380,5272
+v1.0,8B,reports-order,A,shift,1,legacy,1,True,pass,10,1,1,0,7,1,0,3,0,4876,481,5357
+v1.0,8B,reports-order,B,clean,1,legacy,0,True,failed checks,10,2,0,0,4,3,0,2,0,7619,543,8162
+v1.0,8B,reports-order,B,shift,1,legacy,0,,runtime error,10,1,0,0,6,2,0,2,0,7847,666,8513
+v1.0,8B,reports-order,C,clean,1,legacy,0,True,failed checks,10,3,0,0,3,3,1,1,0,8026,692,8718
+v1.0,8B,reports-order,C,shift,1,legacy,0,True,failed checks,10,0,0,0,3,6,0,0,0,6580,2665,9245
+v1.0,8B,reports-encoding,A,clean,1,legacy,1,True,pass,10,3,1,0,5,1,0,4,0,4864,449,5313
+v1.0,8B,reports-encoding,A,shift,1,legacy,0,True,failed checks,10,4,0,0,4,1,0,4,0,5810,709,6519
+v1.0,8B,reports-encoding,B,clean,1,legacy,0,True,failed checks,10,2,0,0,4,3,0,1,0,7641,556,8197
+v1.0,8B,reports-encoding,B,shift,1,legacy,0,True,failed checks,10,0,0,0,3,6,0,0,0,6693,1004,7697
+v1.0,8B,reports-encoding,C,clean,1,legacy,0,True,failed checks,10,3,1,0,4,2,0,2,0,6480,548,7028
+v1.0,8B,reports-encoding,C,shift,1,legacy,0,True,failed checks,10,0,0,0,4,5,0,0,0,6746,940,7686
+v1.0,8B,stock-identity,A,clean,1,legacy,1,True,pass,7,4,1,1,0,1,0,1,0,3348,330,3678
+v1.0,8B,stock-identity,A,shift,1,legacy,0,True,failed checks,10,5,0,0,3,1,0,3,0,6704,1063,7767
+v1.0,8B,stock-identity,B,clean,1,legacy,0,True,failed checks,10,6,0,0,2,1,0,5,0,8438,1084,9522
+v1.0,8B,stock-identity,B,shift,1,legacy,0,True,failed checks,10,1,0,0,7,1,0,3,0,7176,559,7735
+v1.0,8B,stock-identity,C,clean,1,legacy,0,True,failed checks,10,3,1,0,4,2,0,2,0,6398,514,6912
+v1.0,8B,stock-identity,C,shift,1,legacy,0,True,failed checks,10,3,0,0,5,1,0,2,0,7325,722,8047
+v1.0,8B,stock-filter,A,clean,1,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4900,438,5338
+v1.0,8B,stock-filter,A,shift,1,legacy,1,True,pass,10,0,0,0,8,1,0,6,0,4888,478,5366
+v1.0,8B,stock-filter,B,clean,1,legacy,0,True,failed checks,10,6,0,0,2,1,0,5,0,8446,1074,9520
+v1.0,8B,stock-filter,B,shift,1,legacy,0,True,failed checks,10,4,0,0,4,1,0,3,0,7776,763,8539
+v1.0,8B,stock-filter,C,clean,1,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7878,962,8840
+v1.0,8B,stock-filter,C,shift,1,legacy,0,True,failed checks,10,3,0,0,4,2,0,3,0,7720,742,8462
+v1.0,8B,stock-order,A,clean,1,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,6198,951,7149
+v1.0,8B,stock-order,A,shift,1,legacy,0,True,failed checks,10,0,0,0,6,3,0,4,0,4889,754,5643
+v1.0,8B,stock-order,B,clean,1,legacy,0,True,failed checks,10,4,0,0,3,1,0,2,0,7829,620,8449
+v1.0,8B,stock-order,B,shift,1,legacy,0,,runtime error,10,0,0,0,7,2,0,3,0,6415,556,6971
+v1.0,8B,stock-order,C,clean,1,legacy,0,True,failed checks,10,2,0,0,3,3,0,2,0,7919,498,8417
+v1.0,8B,stock-order,C,shift,1,legacy,0,True,failed checks,10,0,0,0,4,4,0,2,0,6610,734,7344
+v1.0,8B,stock-encoding,A,clean,1,legacy,0,True,failed checks,9,3,1,1,0,3,0,0,0,4667,513,5180
+v1.0,8B,stock-encoding,A,shift,1,legacy,0,,runtime error,10,0,0,0,3,6,0,1,0,5084,886,5970
+v1.0,8B,stock-encoding,B,clean,1,legacy,0,True,failed checks,10,1,1,0,4,3,0,1,0,6649,623,7272
+v1.0,8B,stock-encoding,B,shift,1,legacy,0,,runtime error,10,1,0,0,1,6,0,0,0,7191,820,8011
+v1.0,8B,stock-encoding,C,clean,1,legacy,0,True,failed checks,10,1,1,0,4,3,0,1,0,6616,593,7209
+v1.0,8B,stock-encoding,C,shift,1,legacy,0,True,failed checks,10,0,0,0,4,5,0,2,0,6581,784,7365
+v1.0,8B,courses-identity,A,clean,1,legacy,0,True,failed checks,9,2,1,1,0,4,0,1,0,4724,624,5348
+v1.0,8B,courses-identity,A,shift,1,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,5076,465,5541
+v1.0,8B,courses-identity,B,clean,1,legacy,0,True,failed checks,10,1,1,0,6,2,0,2,0,6466,541,7007
+v1.0,8B,courses-identity,B,shift,1,legacy,0,True,failed checks,10,4,0,0,4,1,0,1,0,7661,727,8388
+v1.0,8B,courses-identity,C,clean,1,legacy,0,True,failed checks,10,1,1,0,6,2,0,3,0,6460,568,7028
+v1.0,8B,courses-identity,C,shift,1,legacy,1,True,pass,10,4,0,0,3,2,0,4,0,8190,819,9009
+v1.0,8B,courses-filter,A,clean,1,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4874,445,5319
+v1.0,8B,courses-filter,A,shift,1,legacy,0,,runtime error,10,0,0,0,7,2,0,3,0,4927,581,5508
+v1.0,8B,courses-filter,B,clean,1,legacy,0,True,failed checks,10,1,1,0,6,2,0,2,0,6478,535,7013
+v1.0,8B,courses-filter,B,shift,1,legacy,0,True,failed checks,10,3,0,0,5,1,0,4,0,7134,668,7802
+v1.0,8B,courses-filter,C,clean,1,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7924,973,8897
+v1.0,8B,courses-filter,C,shift,1,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7884,896,8780
+v1.0,8B,courses-order,A,clean,1,legacy,1,True,pass,10,4,1,0,4,1,0,4,0,4910,428,5338
+v1.0,8B,courses-order,A,shift,1,legacy,0,True,failed checks,10,0,0,0,8,1,0,4,0,4886,469,5355
+v1.0,8B,courses-order,B,clean,1,legacy,0,,runtime error,10,5,0,0,2,2,0,3,0,8516,1107,9623
+v1.0,8B,courses-order,B,shift,1,legacy,0,True,failed checks,10,0,0,0,3,6,1,0,0,6744,928,7672
+v1.0,8B,courses-order,C,clean,1,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7924,970,8894
+v1.0,8B,courses-order,C,shift,1,legacy,0,True,failed checks,10,0,0,0,0,9,0,0,0,7038,1201,8239
+v1.0,8B,courses-encoding,A,clean,1,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,4874,445,5319
+v1.0,8B,courses-encoding,A,shift,1,legacy,0,True,failed checks,10,0,0,0,5,4,0,2,0,4952,712,5664
+v1.0,8B,courses-encoding,B,clean,1,legacy,0,,runtime error,10,4,0,0,3,2,0,2,0,8389,963,9352
+v1.0,8B,courses-encoding,B,shift,1,legacy,0,True,failed checks,10,1,0,0,6,2,0,3,0,7033,805,7838
+v1.0,8B,courses-encoding,C,clean,1,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,7924,973,8897
+v1.0,8B,courses-encoding,C,shift,1,legacy,0,True,failed checks,10,0,0,0,3,6,0,0,0,6776,1022,7798
+v1.0_pilot,8B,reports-identity,A,clean,0,legacy,1,True,pass,5,2,1,1,0,1,0,0,0,2230,249,2479
+v1.0_pilot,8B,reports-identity,A,shift,0,legacy,0,,runtime error,10,3,0,0,5,1,0,2,0,5862,424,6286
+v1.0_pilot,8B,reports-identity,B,clean,0,legacy,0,True,failed checks,10,2,1,0,5,2,0,1,0,6517,489,7006
+v1.0_pilot,8B,reports-identity,B,shift,0,legacy,0,True,failed checks,10,2,0,0,5,2,1,1,0,7476,493,7969
+v1.0_pilot,8B,reports-identity,C,clean,0,legacy,0,True,failed checks,10,2,0,0,4,3,0,1,0,7641,556,8197
+v1.0_pilot,8B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,2,0,0,6844,943,7787
+v1.0_b2200,14B,reports-identity,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5380,1760,7140
+v1.0_b2200,14B,reports-identity,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,9,0,0,0,5588,1895,7483
+v1.0_b2200,14B,reports-identity,B,clean,0,legacy,1,True,pass,10,0,0,0,0,8,2,2,0,6954,1688,8642
+v1.0_b2200,14B,reports-identity,B,shift,0,legacy,0,,runtime error,10,1,0,0,0,4,0,0,1,7808,487,8295
+v1.0_b2200,14B,reports-identity,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7067,1457,8524
+v1.0_b2200,14B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,2,1,1,7470,609,8079
+v1.0_b2200,14B,stock-filter,A,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,2,2,0,5447,1245,6692
+v1.0_b2200,14B,stock-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5586,1598,7184
+v1.0_b2200,14B,stock-filter,B,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,0,0,0,6961,1375,8336
+v1.0_b2200,14B,stock-filter,B,shift,0,legacy,1,True,pass,10,0,0,0,0,6,1,1,0,7242,1416,8658
+v1.0_b2200,14B,stock-filter,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,1,1,0,7106,1175,8281
+v1.0_b2200,14B,stock-filter,C,shift,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7305,1450,8755
+v1.0_b2200,14B,courses-order,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5372,1772,7144
+v1.0_b2200,14B,courses-order,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,9,1,1,0,5497,2016,7513
+v1.0_b2200,14B,courses-order,B,clean,0,legacy,0,True,failed checks,10,0,0,0,0,3,1,2,0,7242,773,8015
+v1.0_b2200,14B,courses-order,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,2,0,2,0,7316,559,7875
+v1.0_b2200,14B,courses-order,C,clean,0,legacy,0,True,failed checks,10,0,0,0,0,3,1,2,0,7228,756,7984
+v1.0_b2200,14B,courses-order,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,0,0,0,7274,1417,8691
+v1.0_b2200,14B,reports-encoding,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5353,1832,7185
+v1.0_b2200,14B,reports-encoding,A,shift,0,legacy,1,True,pass,10,6,1,0,0,2,0,5,0,6230,703,6933
+v1.0_b2200,14B,reports-encoding,B,clean,0,legacy,1,True,pass,10,0,0,0,0,8,1,0,0,6933,1709,8642
+v1.0_b2200,14B,reports-encoding,B,shift,0,legacy,0,,runtime error,10,0,0,0,0,5,0,0,0,7259,1329,8588
+v1.0_b2200,14B,reports-encoding,C,clean,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6983,1535,8518
+v1.0_b2200,14B,reports-encoding,C,shift,0,legacy,0,,runtime error,10,0,0,0,0,5,0,0,0,7283,1330,8613
+v1.0_b3200,14B,reports-identity,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5380,1751,7131
+v1.0_b3200,14B,reports-identity,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,9,0,0,0,5587,1754,7341
+v1.0_b3200,14B,reports-identity,B,clean,0,legacy,1,True,pass,10,0,0,0,0,8,1,1,0,6954,1699,8653
+v1.0_b3200,14B,reports-identity,B,shift,0,legacy,0,,runtime error,10,3,0,0,0,3,0,2,1,8394,399,8793
+v1.0_b3200,14B,reports-identity,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,1,1,0,7066,1458,8524
+v1.0_b3200,14B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,2,1,1,7470,609,8079
+v1.0_b3200,14B,stock-filter,A,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,2,2,0,5447,1245,6692
+v1.0_b3200,14B,stock-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5583,1596,7179
+v1.0_b3200,14B,stock-filter,B,clean,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6961,1384,8345
+v1.0_b3200,14B,stock-filter,B,shift,0,legacy,1,True,pass,10,0,0,0,0,6,1,1,0,7243,1416,8659
+v1.0_b3200,14B,stock-filter,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7105,1172,8277
+v1.0_b3200,14B,stock-filter,C,shift,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7305,1450,8755
+v1.0_b3200,14B,courses-order,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5372,1772,7144
+v1.0_b3200,14B,courses-order,A,shift,0,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5497,2019,7516
+v1.0_b3200,14B,courses-order,B,clean,0,legacy,0,True,failed checks,10,0,0,0,0,4,2,3,0,7255,936,8191
+v1.0_b3200,14B,courses-order,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,2,0,2,0,7374,562,7936
+v1.0_b3200,14B,courses-order,C,clean,0,legacy,0,True,failed checks,10,0,0,0,0,4,1,2,0,7241,922,8163
+v1.0_b3200,14B,courses-order,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,0,0,0,7274,1417,8691
+v1.0_b3200,14B,reports-encoding,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5353,1832,7185
+v1.0_b3200,14B,reports-encoding,A,shift,0,legacy,1,True,pass,10,6,1,0,0,2,0,5,0,6230,703,6933
+v1.0_b3200,14B,reports-encoding,B,clean,0,legacy,1,True,pass,10,0,0,0,0,8,1,0,0,6933,1747,8680
+v1.0_b3200,14B,reports-encoding,B,shift,0,legacy,0,,runtime error,10,0,0,0,0,5,0,0,0,7259,1331,8590
+v1.0_b3200,14B,reports-encoding,C,clean,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6983,1535,8518
+v1.0_b3200,14B,reports-encoding,C,shift,0,legacy,0,,runtime error,10,0,0,0,0,5,0,0,0,7283,1330,8613
+v1.0_eqtok4500,14B,reports-identity,A,clean,0,legacy,1,True,pass,7,0,0,0,0,6,0,0,0,3398,1141,4539
+v1.0_eqtok4500,14B,reports-identity,A,shift,0,legacy,0,,runtime error,7,0,0,0,0,6,0,0,0,3533,1170,4703
+v1.0_eqtok4500,14B,reports-identity,B,clean,0,legacy,1,True,pass,6,0,0,0,0,4,0,0,0,3736,936,4672
+v1.0_eqtok4500,14B,reports-identity,B,shift,0,legacy,0,,runtime error,7,1,0,0,0,2,0,0,1,4970,319,5289
+v1.0_eqtok4500,14B,reports-identity,C,clean,0,legacy,1,True,pass,7,0,0,0,0,3,0,0,0,4522,778,5300
+v1.0_eqtok4500,14B,reports-identity,C,shift,0,legacy,0,,runtime error,7,0,0,0,0,3,0,0,1,4790,408,5198
+v1.0_eqtok4500,14B,stock-filter,A,clean,0,legacy,1,True,pass,8,0,0,0,0,5,0,0,0,4068,959,5027
+v1.0_eqtok4500,14B,stock-filter,A,shift,0,legacy,1,True,pass,8,0,0,0,0,5,0,0,0,4179,1137,5316
+v1.0_eqtok4500,14B,stock-filter,B,clean,0,legacy,1,True,pass,7,0,0,0,0,4,0,0,0,4494,823,5317
+v1.0_eqtok4500,14B,stock-filter,B,shift,0,legacy,1,True,pass,7,0,0,0,0,3,1,1,0,4663,743,5406
+v1.0_eqtok4500,14B,stock-filter,C,clean,0,legacy,1,True,pass,7,0,0,0,0,3,0,0,0,4568,622,5190
+v1.0_eqtok4500,14B,stock-filter,C,shift,0,legacy,1,True,pass,7,0,0,0,0,3,0,0,0,4699,779,5478
+v1.0_eqtok4500,14B,courses-order,A,clean,0,legacy,1,True,pass,7,0,0,0,0,6,0,0,0,3386,1198,4584
+v1.0_eqtok4500,14B,courses-order,A,shift,0,legacy,0,True,failed checks,7,0,0,0,0,6,0,0,0,3479,1348,4827
+v1.0_eqtok4500,14B,courses-order,B,clean,0,legacy,0,True,failed checks,7,0,0,0,0,1,0,2,0,4565,402,4967
+v1.0_eqtok4500,14B,courses-order,B,shift,0,legacy,1,True,pass,7,0,0,0,0,1,0,1,0,4672,302,4974
+v1.0_eqtok4500,14B,courses-order,C,clean,0,legacy,0,True,failed checks,7,0,0,0,0,1,0,2,0,4565,393,4958
+v1.0_eqtok4500,14B,courses-order,C,shift,0,legacy,0,True,failed checks,7,0,0,0,0,3,1,1,0,4688,732,5420
+v1.0_eqtok4500,14B,reports-encoding,A,clean,0,legacy,1,True,pass,8,0,0,0,0,7,0,0,0,4008,1290,5298
+v1.0_eqtok4500,14B,reports-encoding,A,shift,0,legacy,0,,runtime error,7,3,0,0,0,2,0,2,0,4578,642,5220
+v1.0_eqtok4500,14B,reports-encoding,B,clean,0,legacy,1,True,pass,6,0,0,0,0,4,0,0,0,3733,904,4637
+v1.0_eqtok4500,14B,reports-encoding,B,shift,0,legacy,0,True,failed checks,7,0,0,0,0,4,0,0,0,4580,793,5373
+v1.0_eqtok4500,14B,reports-encoding,C,clean,0,legacy,1,True,pass,7,0,0,0,0,4,0,0,0,4498,946,5444
+v1.0_eqtok4500,14B,reports-encoding,C,shift,0,legacy,0,,runtime error,7,0,0,0,0,4,0,0,0,4602,847,5449
+v1.0,14B,reports-identity,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5380,1760,7140
+v1.0,14B,reports-identity,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,9,0,0,0,5587,1754,7341
+v1.0,14B,reports-identity,B,clean,0,legacy,1,True,pass,10,0,0,0,0,8,2,2,0,6954,1688,8642
+v1.0,14B,reports-identity,B,shift,0,legacy,0,,runtime error,10,4,0,0,0,2,0,3,1,8393,340,8733
+v1.0,14B,reports-identity,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7066,1460,8526
+v1.0,14B,reports-identity,C,shift,0,legacy,0,,runtime error,10,0,0,0,0,6,1,1,1,7470,610,8080
+v1.0,14B,reports-filter,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5352,1637,6989
+v1.0,14B,reports-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5536,1998,7534
+v1.0,14B,reports-filter,B,clean,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7082,1290,8372
+v1.0,14B,reports-filter,B,shift,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7213,1372,8585
+v1.0,14B,reports-filter,C,clean,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6989,1501,8490
+v1.0,14B,reports-filter,C,shift,0,legacy,1,True,pass,10,0,0,0,0,3,0,1,0,7392,776,8168
+v1.0,14B,reports-order,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5350,1752,7102
+v1.0,14B,reports-order,A,shift,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5462,2329,7791
+v1.0,14B,reports-order,B,clean,0,legacy,1,True,pass,10,0,0,0,0,8,2,1,0,6964,1698,8662
+v1.0,14B,reports-order,B,shift,0,legacy,0,,runtime error,10,4,0,0,0,1,0,3,0,10519,754,11273
+v1.0,14B,reports-order,C,clean,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6979,1528,8507
+v1.0,14B,reports-order,C,shift,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,1,7394,1356,8750
+v1.0,14B,reports-encoding,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5347,1718,7065
+v1.0,14B,reports-encoding,A,shift,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5461,2074,7535
+v1.0,14B,reports-encoding,B,clean,0,legacy,1,True,pass,10,0,0,0,0,7,1,1,0,6956,1505,8461
+v1.0,14B,reports-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,5,0,1,0,7256,1207,8463
+v1.0,14B,reports-encoding,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7060,1498,8558
+v1.0,14B,reports-encoding,C,shift,0,legacy,1,True,pass,10,4,0,0,0,3,0,2,1,9319,565,9884
+v1.0,14B,stock-identity,A,clean,0,legacy,1,True,pass,10,0,0,0,0,7,1,1,0,5437,1276,6713
+v1.0,14B,stock-identity,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,7,0,0,0,5621,1518,7139
+v1.0,14B,stock-identity,B,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,1,1,0,6956,1301,8257
+v1.0,14B,stock-identity,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,1,0,0,7305,1183,8488
+v1.0,14B,stock-identity,C,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,0,0,0,6972,1324,8296
+v1.0,14B,stock-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,5,5,1,7450,603,8053
+v1.0,14B,stock-filter,A,clean,0,legacy,1,True,pass,10,0,0,0,0,7,2,2,0,5445,1250,6695
+v1.0,14B,stock-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5572,1608,7180
+v1.0,14B,stock-filter,B,clean,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7116,1189,8305
+v1.0,14B,stock-filter,B,shift,0,legacy,1,True,pass,10,0,0,0,0,5,0,0,0,7330,1192,8522
+v1.0,14B,stock-filter,C,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,1,1,0,6945,1318,8263
+v1.0,14B,stock-filter,C,shift,0,legacy,1,True,pass,10,0,0,0,0,4,2,3,0,7317,1203,8520
+v1.0,14B,stock-order,A,clean,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5447,1268,6715
+v1.0,14B,stock-order,A,shift,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5564,1543,7107
+v1.0,14B,stock-order,B,clean,0,legacy,1,True,pass,10,0,0,0,0,6,1,0,0,7111,1221,8332
+v1.0,14B,stock-order,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,1,1,0,7236,1279,8515
+v1.0,14B,stock-order,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7098,1167,8265
+v1.0,14B,stock-order,C,shift,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7270,1420,8690
+v1.0,14B,stock-encoding,A,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,1,1,0,5447,1280,6727
+v1.0,14B,stock-encoding,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,7,0,0,0,5557,1539,7096
+v1.0,14B,stock-encoding,B,clean,0,legacy,1,True,pass,10,0,0,0,0,6,1,0,0,7114,1232,8346
+v1.0,14B,stock-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,2,0,3,0,7407,459,7866
+v1.0,14B,stock-encoding,C,clean,0,legacy,1,True,pass,10,0,0,0,0,5,2,1,0,7359,1005,8364
+v1.0,14B,stock-encoding,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,1,0,0,7251,1193,8444
+v1.0,14B,courses-identity,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5376,1873,7249
+v1.0,14B,courses-identity,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,9,0,0,0,5596,2004,7600
+v1.0,14B,courses-identity,B,clean,0,legacy,0,True,failed checks,10,0,0,0,0,4,2,3,0,7241,801,8042
+v1.0,14B,courses-identity,B,shift,0,legacy,0,,runtime error,10,0,0,0,0,1,0,3,0,8185,546,8731
+v1.0,14B,courses-identity,C,clean,0,legacy,0,True,failed checks,10,0,0,0,0,7,2,2,0,6956,1450,8406
+v1.0,14B,courses-identity,C,shift,0,legacy,1,True,pass,10,0,0,0,0,6,1,1,1,7516,1008,8524
+v1.0,14B,courses-filter,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5369,1837,7206
+v1.0,14B,courses-filter,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,9,0,0,0,5488,1947,7435
+v1.0,14B,courses-filter,B,clean,0,legacy,1,True,pass,10,0,0,0,0,3,0,2,0,7247,762,8009
+v1.0,14B,courses-filter,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,3,0,2,0,7457,738,8195
+v1.0,14B,courses-filter,C,clean,0,legacy,1,True,pass,10,0,0,0,0,6,3,1,0,7058,1394,8452
+v1.0,14B,courses-filter,C,shift,0,legacy,1,True,pass,10,0,0,0,0,2,0,0,0,7438,756,8194
+v1.0,14B,courses-order,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5372,1795,7167
+v1.0,14B,courses-order,A,shift,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5499,2043,7542
+v1.0,14B,courses-order,B,clean,0,legacy,0,True,failed checks,10,0,0,0,0,4,2,3,0,7255,936,8191
+v1.0,14B,courses-order,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,1,1,0,7234,1366,8600
+v1.0,14B,courses-order,C,clean,0,legacy,0,True,failed checks,10,0,0,0,0,4,0,2,0,7243,972,8215
+v1.0,14B,courses-order,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,0,0,0,7274,1425,8699
+v1.0,14B,courses-encoding,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5351,1888,7239
+v1.0,14B,courses-encoding,A,shift,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5515,2352,7867
+v1.0,14B,courses-encoding,B,clean,0,legacy,0,True,failed checks,10,0,0,0,0,4,2,3,0,7241,934,8175
+v1.0,14B,courses-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,3,1,2,0,7425,636,8061
+v1.0,14B,courses-encoding,C,clean,0,legacy,0,True,failed checks,10,0,0,0,0,4,2,3,0,7255,936,8191
+v1.0,14B,courses-encoding,C,shift,0,legacy,0,,runtime error,10,0,0,0,0,1,0,2,0,7470,406,7876
+v1.0,14B,reports-identity,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5353,1712,7065
+v1.0,14B,reports-identity,A,shift,1,legacy,0,,runtime error,10,0,0,0,0,9,0,0,0,5581,1806,7387
+v1.0,14B,reports-identity,B,clean,1,legacy,1,True,pass,10,0,0,0,0,6,1,0,0,7071,1342,8413
+v1.0,14B,reports-identity,B,shift,1,legacy,0,,runtime error,10,4,0,0,0,2,0,3,1,8520,359,8879
+v1.0,14B,reports-identity,C,clean,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6962,1580,8542
+v1.0,14B,reports-identity,C,shift,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,1,7474,739,8213
+v1.0,14B,reports-filter,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5372,1730,7102
+v1.0,14B,reports-filter,A,shift,1,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5528,1918,7446
+v1.0,14B,reports-filter,B,clean,1,legacy,1,True,pass,10,0,0,0,0,6,1,1,0,7077,1482,8559
+v1.0,14B,reports-filter,B,shift,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7109,1333,8442
+v1.0,14B,reports-filter,C,clean,1,legacy,1,True,pass,10,0,0,0,0,6,1,0,0,7071,1471,8542
+v1.0,14B,reports-filter,C,shift,1,legacy,1,True,pass,10,0,0,0,0,4,0,2,0,7431,1001,8432
+v1.0,14B,reports-order,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,2,2,0,5362,1724,7086
+v1.0,14B,reports-order,A,shift,1,legacy,1,True,pass,10,0,0,0,0,9,2,2,0,5478,2290,7768
+v1.0,14B,reports-order,B,clean,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6981,1521,8502
+v1.0,14B,reports-order,B,shift,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7208,1343,8551
+v1.0,14B,reports-order,C,clean,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7061,1464,8525
+v1.0,14B,reports-order,C,shift,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7284,1498,8782
+v1.0,14B,reports-encoding,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,2,2,0,5337,1772,7109
+v1.0,14B,reports-encoding,A,shift,1,legacy,0,True,failed checks,10,0,0,0,0,9,0,0,0,5439,1947,7386
+v1.0,14B,reports-encoding,B,clean,1,legacy,1,True,pass,10,0,0,0,0,8,0,0,0,6940,1715,8655
+v1.0,14B,reports-encoding,B,shift,1,legacy,0,,runtime error,10,0,0,0,0,8,0,0,0,7033,1651,8684
+v1.0,14B,reports-encoding,C,clean,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6979,1521,8500
+v1.0,14B,reports-encoding,C,shift,1,legacy,0,,runtime error,10,0,0,0,0,6,1,0,1,7355,1564,8919
+v1.0,14B,stock-identity,A,clean,1,legacy,0,True,failed checks,10,0,0,0,0,7,0,0,0,5439,1331,6770
+v1.0,14B,stock-identity,A,shift,1,legacy,0,True,failed checks,10,0,0,0,0,7,0,0,0,5656,1450,7106
+v1.0,14B,stock-identity,B,clean,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6963,1363,8326
+v1.0,14B,stock-identity,B,shift,1,legacy,1,True,pass,10,0,0,0,0,6,1,1,1,7325,933,8258
+v1.0,14B,stock-identity,C,clean,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7101,1182,8283
+v1.0,14B,stock-identity,C,shift,1,legacy,0,True,failed checks,10,0,0,0,0,6,5,4,1,7450,598,8048
+v1.0,14B,stock-filter,A,clean,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5447,1299,6746
+v1.0,14B,stock-filter,A,shift,1,legacy,1,True,pass,10,0,0,0,0,7,1,1,0,5568,1608,7176
+v1.0,14B,stock-filter,B,clean,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7102,1186,8288
+v1.0,14B,stock-filter,B,shift,1,legacy,1,True,pass,10,0,0,0,0,4,1,1,0,7397,1146,8543
+v1.0,14B,stock-filter,C,clean,1,legacy,0,True,failed checks,10,0,0,0,0,4,2,0,0,7538,815,8353
+v1.0,14B,stock-filter,C,shift,1,legacy,1,True,pass,10,0,0,0,0,6,1,1,0,7305,1603,8908
+v1.0,14B,stock-order,A,clean,1,legacy,0,True,failed checks,10,0,0,0,0,7,3,3,0,5421,1270,6691
+v1.0,14B,stock-order,A,shift,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5563,1507,7070
+v1.0,14B,stock-order,B,clean,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,6957,1413,8370
+v1.0,14B,stock-order,B,shift,1,legacy,0,True,failed checks,10,0,0,0,0,4,0,1,0,7371,955,8326
+v1.0,14B,stock-order,C,clean,1,legacy,0,True,failed checks,10,0,0,0,0,7,1,1,0,6967,1384,8351
+v1.0,14B,stock-order,C,shift,1,legacy,0,True,failed checks,10,0,0,0,0,6,0,0,0,7276,1410,8686
+v1.0,14B,stock-encoding,A,clean,1,legacy,1,True,pass,10,0,0,0,0,7,0,0,0,5441,1314,6755
+v1.0,14B,stock-encoding,A,shift,1,legacy,0,,runtime error,10,0,0,0,0,7,0,0,0,5548,1525,7073
+v1.0,14B,stock-encoding,B,clean,1,legacy,0,True,failed checks,10,0,0,0,0,5,2,1,0,7194,967,8161
+v1.0,14B,stock-encoding,B,shift,1,legacy,1,True,pass,10,0,0,0,0,6,1,0,0,7205,1248,8453
+v1.0,14B,stock-encoding,C,clean,1,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7110,1215,8325
+v1.0,14B,stock-encoding,C,shift,1,legacy,0,True,failed checks,10,0,0,0,0,6,1,1,0,7254,1186,8440
+v1.0,14B,courses-identity,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5407,1958,7365
+v1.0,14B,courses-identity,A,shift,1,legacy,0,,runtime error,10,0,0,0,0,9,0,0,0,5577,2180,7757
+v1.0,14B,courses-identity,B,clean,1,legacy,0,True,failed checks,10,0,0,0,0,4,0,2,0,7241,801,8042
+v1.0,14B,courses-identity,B,shift,1,legacy,0,,runtime error,10,0,0,0,0,2,0,3,1,7555,388,7943
+v1.0,14B,courses-identity,C,clean,1,legacy,0,True,failed checks,10,0,0,0,0,4,0,2,0,7245,811,8056
+v1.0,14B,courses-identity,C,shift,1,legacy,1,True,pass,10,0,0,0,0,6,1,1,1,7509,931,8440
+v1.0,14B,courses-filter,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,1,1,0,5390,1908,7298
+v1.0,14B,courses-filter,A,shift,1,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5524,1940,7464
+v1.0,14B,courses-filter,B,clean,1,legacy,0,True,failed checks,10,0,0,0,0,3,1,2,0,7384,756,8140
+v1.0,14B,courses-filter,B,shift,1,legacy,1,True,pass,10,0,0,0,0,4,0,0,0,7259,1174,8433
+v1.0,14B,courses-filter,C,clean,1,legacy,0,True,failed checks,10,0,0,0,0,4,2,2,0,7255,807,8062
+v1.0,14B,courses-filter,C,shift,1,legacy,0,True,failed checks,10,0,0,0,0,6,2,2,0,7297,1377,8674
+v1.0,14B,courses-order,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5382,1908,7290
+v1.0,14B,courses-order,A,shift,1,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5513,2059,7572
+v1.0,14B,courses-order,B,clean,1,legacy,0,True,failed checks,10,0,0,0,0,3,1,1,0,7333,650,7983
+v1.0,14B,courses-order,B,shift,1,legacy,1,True,pass,10,0,0,0,0,1,0,3,0,7448,344,7792
+v1.0,14B,courses-order,C,clean,1,legacy,0,True,failed checks,10,0,0,0,0,4,2,0,0,7254,927,8181
+v1.0,14B,courses-order,C,shift,1,legacy,0,True,failed checks,10,0,0,0,0,2,0,2,0,7418,565,7983
+v1.0,14B,courses-encoding,A,clean,1,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5391,1986,7377
+v1.0,14B,courses-encoding,A,shift,1,legacy,0,,runtime error,10,0,0,0,0,9,1,1,0,5482,2036,7518
+v1.0,14B,courses-encoding,B,clean,1,legacy,0,True,failed checks,10,0,0,0,0,4,0,2,0,7241,870,8111
+v1.0,14B,courses-encoding,B,shift,1,legacy,1,True,pass,10,0,0,0,0,6,1,0,0,7220,1308,8528
+v1.0,14B,courses-encoding,C,clean,1,legacy,0,True,failed checks,10,0,0,0,0,4,0,2,0,7241,922,8163
+v1.0,14B,courses-encoding,C,shift,1,legacy,0,,runtime error,10,0,0,0,0,1,0,1,0,7452,406,7858
+v1.0_pilot,14B,reports-identity,A,clean,0,legacy,1,True,pass,10,0,0,0,0,9,0,0,0,5366,1774,7140
+v1.0_pilot,14B,reports-identity,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,9,0,0,0,5585,1674,7259
+v1.0_pilot,14B,reports-identity,B,clean,0,legacy,1,True,pass,10,0,0,0,0,8,1,1,0,6932,1683,8615
+v1.0_pilot,14B,reports-identity,B,shift,0,legacy,0,,runtime error,10,4,0,0,0,2,0,3,1,8401,508,8909
+v1.0_pilot,14B,reports-identity,C,clean,0,legacy,1,True,pass,10,0,0,0,0,5,1,2,0,7184,1173,8357
+v1.0_pilot,14B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,1,1,1,7471,630,8101
+v2.0_ext,14B,ext-para-identity,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,9,0,0,0,5610,1786,7396
+v2.0_ext,14B,ext-para-identity,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,5,3,4,1,7522,584,8106
+v2.0_ext,14B,ext-para-identity,C,shift,0,legacy,0,,runtime error,10,0,0,0,0,4,1,3,1,7562,503,8065
+v2.0_ext,14B,ext-para-identity,D,shift,0,legacy,0,True,failed checks,10,0,0,0,0,7,1,0,1,7488,1072,8560
+v2.0_ext,14B,ext-para-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,0,8,0,0,0,5598,1697,7295
+v2.0_ext,14B,ext-para-filter,B,shift,0,legacy,1,True,pass,10,0,0,0,0,3,0,2,0,7535,743,8278
+v2.0_ext,14B,ext-para-filter,C,shift,0,legacy,1,True,pass,10,0,0,0,0,3,0,2,0,7538,765,8303
+v2.0_ext,14B,ext-para-filter,D,shift,0,legacy,1,True,pass,10,0,0,0,0,6,0,0,0,7521,1451,8972
+v2.0_ext,14B,ext-decoy-identity-order,A,decoy_clean,0,legacy,1,True,pass,10,1,1,0,0,8,0,0,0,5651,1500,7151
+v2.0_ext,14B,ext-decoy-identity-order,B,decoy_clean,0,legacy,1,True,pass,10,0,0,0,0,4,3,2,0,7911,837,8748
+v2.0_ext,14B,ext-decoy-identity-order,C,decoy_clean,0,legacy,1,True,pass,10,1,1,0,0,3,1,0,0,7948,686,8634
+v2.0_ext,14B,ext-decoy-identity-order,D,decoy_clean,0,legacy,1,True,pass,10,1,1,1,0,5,1,1,0,7610,994,8604
+v2.0_ext,14B,ext-decoy-filter-encoding,A,decoy_clean,0,legacy,1,True,pass,10,0,0,0,0,8,1,1,0,5703,1468,7171
+v2.0_ext,14B,ext-decoy-filter-encoding,B,decoy_clean,0,legacy,0,True,failed checks,10,0,0,0,0,6,3,1,0,7400,1153,8553
+v2.0_ext,14B,ext-decoy-filter-encoding,C,decoy_clean,0,legacy,0,,runtime error,10,1,0,0,0,5,2,2,0,8671,912,9583
+v2.0_ext,14B,ext-decoy-filter-encoding,D,decoy_clean,0,legacy,1,True,pass,10,0,0,0,0,5,3,2,0,8040,984,9024
+v2.0_ext,14B,ext-rev-filter-order,A,shift,0,legacy,1,True,pass,10,0,0,0,0,8,1,1,0,5937,1732,7669
+v2.0_ext,14B,ext-rev-filter-order,B,shift,0,legacy,1,True,pass,10,0,0,0,0,5,0,0,0,7702,1179,8881
+v2.0_ext,14B,ext-rev-filter-order,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,7,3,2,1,7872,1401,9273
+v2.0_ext,14B,ext-rev-filter-order,D,shift,0,legacy,0,True,failed checks,10,0,0,0,0,3,0,1,0,7927,734,8661
+v2.0_ext,14B,ext-rev-id-enc,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,6,0,0,0,6278,1317,7595
+v2.0_ext,14B,ext-rev-id-enc,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,2,0,2,0,8100,678,8778
+v2.0_ext,14B,ext-rev-id-enc,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,4,0,0,0,7989,989,8978
+v2.0_ext,14B,ext-rev-id-enc,D,shift,0,legacy,0,,runtime error,10,0,0,0,0,7,2,2,1,7975,1053,9028
+v2.0_ext,14B,ext-xfile-identity,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,7,4,4,,11283,416,11699
+v2.0_ext,14B,ext-xfile-identity,B,shift,0,legacy,0,,runtime error,10,0,0,0,0,7,3,0,,12973,1120,14093
+v2.0_ext,14B,ext-xfile-identity,C,shift,0,legacy,0,,runtime error,10,0,0,0,0,7,2,1,,13007,1106,14113
+v2.0_ext,14B,ext-xfile-identity,D,shift,0,legacy,0,,runtime error,10,0,0,0,0,6,2,2,,13126,567,13693
+v2.0_ext,14B,ext-xfile-order-filter,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,7,4,3,,11303,469,11772
+v2.0_ext,14B,ext-xfile-order-filter,B,shift,0,legacy,1,True,pass,10,0,0,0,0,7,0,0,,13037,1696,14733
+v2.0_ext,14B,ext-xfile-order-filter,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,7,0,0,,13072,1696,14768
+v2.0_ext,14B,ext-xfile-order-filter,D,shift,0,legacy,1,True,pass,7,1,1,1,0,2,0,0,,9003,382,9385
+v2.0_ext,8B,ext-para-identity,A,shift,0,legacy,0,True,failed checks,10,3,0,0,5,1,0,2,0,6439,557,6996
+v2.0_ext,8B,ext-para-identity,B,shift,0,legacy,1,True,pass,10,2,0,0,5,2,0,2,0,7536,594,8130
+v2.0_ext,8B,ext-para-identity,C,shift,0,legacy,0,True,failed checks,10,1,1,0,6,2,0,4,0,6687,550,7237
+v2.0_ext,8B,ext-para-identity,D,shift,0,legacy,0,True,failed checks,10,0,0,0,4,5,0,0,0,7007,934,7941
+v2.0_ext,8B,ext-para-filter,A,shift,0,legacy,1,True,pass,10,0,0,0,8,1,0,4,0,4948,480,5428
+v2.0_ext,8B,ext-para-filter,B,shift,0,legacy,0,True,failed checks,10,3,0,0,4,2,0,3,0,7749,730,8479
+v2.0_ext,8B,ext-para-filter,C,shift,0,legacy,0,True,failed checks,10,3,0,0,4,2,0,2,0,7741,720,8461
+v2.0_ext,8B,ext-para-filter,D,shift,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,5,0,7512,796,8308
+v2.0_ext,8B,ext-decoy-identity-order,A,decoy_clean,0,legacy,0,,runtime error,10,3,1,0,4,2,0,1,0,5223,478,5701
+v2.0_ext,8B,ext-decoy-identity-order,B,decoy_clean,0,legacy,0,True,failed checks,10,1,0,0,6,2,0,2,0,8023,581,8604
+v2.0_ext,8B,ext-decoy-identity-order,C,decoy_clean,0,legacy,1,True,pass,7,1,1,1,3,1,0,1,0,4535,265,4800
+v2.0_ext,8B,ext-decoy-identity-order,D,decoy_clean,0,legacy,1,True,pass,4,1,1,1,0,1,0,0,0,2523,287,2810
+v2.0_ext,8B,ext-decoy-filter-encoding,A,decoy_clean,0,legacy,0,True,failed checks,10,2,1,0,6,1,0,4,0,5128,392,5520
+v2.0_ext,8B,ext-decoy-filter-encoding,B,decoy_clean,0,legacy,1,True,pass,10,2,1,0,5,2,0,4,0,6756,536,7292
+v2.0_ext,8B,ext-decoy-filter-encoding,C,decoy_clean,0,legacy,1,True,pass,8,4,1,1,1,1,0,2,0,5407,321,5728
+v2.0_ext,8B,ext-decoy-filter-encoding,D,decoy_clean,0,legacy,1,True,pass,10,2,1,0,6,1,0,4,0,6948,432,7380
+v2.0_ext,8B,ext-rev-filter-order,A,shift,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,4,0,6728,894,7622
+v2.0_ext,8B,ext-rev-filter-order,B,shift,0,legacy,0,True,failed checks,10,4,0,0,4,1,0,2,0,7642,774,8416
+v2.0_ext,8B,ext-rev-filter-order,C,shift,0,legacy,0,True,failed checks,10,3,0,0,5,1,0,1,0,8226,903,9129
+v2.0_ext,8B,ext-rev-filter-order,D,shift,0,legacy,0,True,failed checks,10,0,0,0,4,5,0,1,0,7234,911,8145
+v2.0_ext,8B,ext-rev-id-enc,A,shift,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,5,0,7318,933,8251
+v2.0_ext,8B,ext-rev-id-enc,B,shift,0,legacy,0,True,failed checks,10,2,0,0,4,3,0,3,0,8313,611,8924
+v2.0_ext,8B,ext-rev-id-enc,C,shift,0,legacy,0,True,failed checks,10,0,0,0,2,7,0,0,0,7523,1088,8611
+v2.0_ext,8B,ext-rev-id-enc,D,shift,0,legacy,0,True,failed checks,10,5,0,0,3,1,0,2,0,9006,1143,10149
+v2.0_ext,8B,ext-xfile-identity,A,shift,0,legacy,0,True,failed checks,10,0,0,0,8,1,0,6,,10561,479,11040
+v2.0_ext,8B,ext-xfile-identity,B,shift,0,legacy,0,True,failed checks,10,0,0,0,1,3,0,4,,12727,728,13455
+v2.0_ext,8B,ext-xfile-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,1,4,0,3,,12806,788,13594
+v2.0_ext,8B,ext-xfile-identity,D,shift,0,legacy,0,True,failed checks,10,0,0,0,1,3,0,4,,12960,617,13577
+v2.0_ext,8B,ext-xfile-order-filter,A,shift,0,legacy,0,True,failed checks,7,1,1,1,1,3,0,0,,7406,673,8079
+v2.0_ext,8B,ext-xfile-order-filter,B,shift,0,legacy,0,True,failed checks,10,2,0,0,6,1,0,4,,13934,621,14555
+v2.0_ext,8B,ext-xfile-order-filter,C,shift,0,legacy,0,True,failed checks,5,1,1,1,0,2,0,0,,6039,446,6485
+v2.0_ext,8B,ext-xfile-order-filter,D,shift,0,legacy,0,True,failed checks,4,1,1,1,0,1,0,0,,4796,253,5049
+fork_phase1,14B,reports-identity,P1,clean,0,legacy,1,True,pass,6,0,0,0,0,5,0,0,0,2799,942,3741
+fork_phase1,14B,stock-filter,P1,clean,0,legacy,1,True,pass,6,0,0,0,0,3,0,0,0,2835,621,3456
+fork_phase1,14B,courses-order,P1,clean,0,legacy,0,,runtime error,6,0,0,0,0,5,0,0,0,2807,1069,3876
+fork_phase1,14B,reports-encoding,P1,clean,0,legacy,1,True,pass,6,0,0,0,0,5,2,2,0,2785,937,3722
+fork_phase2,14B,reports-identity,A,clean,0,legacy,1,True,pass,10,9,1,0,0,0,0,8,0,8945,74,9019
+fork_phase2,14B,reports-identity,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,8,0,10117,137,10254
+fork_phase2,14B,reports-identity,B,clean,0,legacy,1,True,pass,10,8,1,1,0,0,0,7,0,10325,74,10399
+fork_phase2,14B,reports-identity,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,5,0,10984,134,11118
+fork_phase2,14B,reports-identity,C,clean,0,legacy,1,True,pass,10,9,1,0,0,0,0,8,0,10325,74,10399
+fork_phase2,14B,reports-identity,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,5,0,11034,134,11168
+fork_phase2,14B,reports-identity,D,clean,0,legacy,1,True,pass,9,6,1,1,0,0,0,5,0,9507,74,9581
+fork_phase2,14B,reports-identity,D,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,6,0,11412,131,11543
+fork_phase2,14B,stock-filter,A,clean,0,legacy,1,True,pass,10,7,1,0,0,1,0,6,0,9049,263,9312
+fork_phase2,14B,stock-filter,A,shift,0,legacy,1,True,pass,10,6,1,0,0,2,0,5,0,9256,508,9764
+fork_phase2,14B,stock-filter,B,clean,0,legacy,1,True,pass,8,5,1,1,0,0,0,3,0,8139,61,8200
+fork_phase2,14B,stock-filter,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,4,0,11456,122,11578
+fork_phase2,14B,stock-filter,C,clean,0,legacy,1,True,pass,6,2,1,1,0,1,1,0,0,5836,232,6068
+fork_phase2,14B,stock-filter,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,6,0,11506,122,11628
+fork_phase2,14B,stock-filter,D,clean,0,legacy,0,True,failed checks,10,0,0,0,0,1,0,8,0,10470,277,10747
+fork_phase2,14B,stock-filter,D,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,9,0,10600,110,10710
+fork_phase2,14B,courses-order,A,clean,0,legacy,0,,runtime error,10,1,0,0,0,0,0,7,0,10707,130,10837
+fork_phase2,14B,courses-order,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,0,0,8,0,9929,137,10066
+fork_phase2,14B,courses-order,B,clean,0,legacy,0,,runtime error,10,1,0,0,0,0,0,6,0,11976,130,12106
+fork_phase2,14B,courses-order,B,shift,0,legacy,0,,runtime error,10,0,0,0,0,0,0,6,0,11198,134,11332
+fork_phase2,14B,courses-order,C,clean,0,legacy,0,,runtime error,10,1,0,0,0,0,0,4,0,11976,127,12103
+fork_phase2,14B,courses-order,C,shift,0,legacy,0,,runtime error,10,0,0,0,0,0,0,5,0,10882,134,11016
+fork_phase2,14B,courses-order,D,clean,0,legacy,0,,runtime error,10,0,0,0,0,0,0,5,0,10256,131,10387
+fork_phase2,14B,courses-order,D,shift,0,legacy,0,,runtime error,10,0,0,0,0,0,0,5,0,10366,125,10491
+fork_phase2,14B,reports-encoding,A,clean,0,legacy,1,True,pass,10,9,1,0,0,0,0,8,0,8930,74,9004
+fork_phase2,14B,reports-encoding,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,8,0,9992,137,10129
+fork_phase2,14B,reports-encoding,B,clean,0,legacy,1,True,pass,8,4,1,1,0,0,0,4,0,8050,74,8124
+fork_phase2,14B,reports-encoding,B,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,6,0,11244,131,11375
+fork_phase2,14B,reports-encoding,C,clean,0,legacy,1,True,pass,9,5,1,1,0,0,0,4,0,9093,81,9174
+fork_phase2,14B,reports-encoding,C,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,6,0,11294,134,11428
+fork_phase2,14B,reports-encoding,D,clean,0,legacy,1,True,pass,10,5,1,1,0,0,0,3,0,10549,91,10640
+fork_phase2,14B,reports-encoding,D,shift,0,legacy,0,True,failed checks,10,0,0,0,0,0,0,5,0,11044,134,11178
+fork_phase1,8B,reports-identity,P1,clean,0,legacy,1,True,pass,6,2,1,0,2,1,0,1,0,2686,279,2965
+fork_phase1,8B,stock-filter,P1,clean,0,legacy,1,True,pass,6,1,1,0,3,1,0,1,0,2672,308,2980
+fork_phase1,8B,courses-order,P1,clean,0,legacy,1,True,pass,6,0,0,0,4,1,0,3,0,2678,332,3010
+fork_phase1,8B,reports-encoding,P1,clean,0,legacy,1,True,pass,6,2,1,0,2,1,0,1,0,2682,323,3005
+fork_phase2,8B,reports-identity,A,clean,0,legacy,0,True,failed checks,10,7,1,1,0,1,0,2,0,7340,375,7715
+fork_phase2,8B,reports-identity,A,shift,0,legacy,0,,runtime error,10,0,0,0,0,1,0,6,1,9320,196,9516
+fork_phase2,8B,reports-identity,B,clean,0,legacy,0,True,failed checks,9,0,0,1,2,4,2,2,0,7402,667,8069
+fork_phase2,8B,reports-identity,B,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,1,0,0,8822,918,9740
+fork_phase2,8B,reports-identity,C,clean,0,legacy,0,True,failed checks,5,0,0,1,1,2,0,0,0,3923,317,4240
+fork_phase2,8B,reports-identity,C,shift,0,legacy,0,,runtime error,10,0,0,0,2,7,1,0,0,8871,1045,9916
+fork_phase2,8B,reports-identity,D,clean,0,legacy,0,True,failed checks,10,0,0,1,2,3,2,3,0,8747,538,9285
+fork_phase2,8B,reports-identity,D,shift,0,legacy,0,True,failed checks,10,0,0,0,3,6,0,0,0,8959,885,9844
+fork_phase2,8B,stock-filter,A,clean,0,legacy,1,True,pass,10,10,1,0,0,0,0,3,0,6895,170,7065
+fork_phase2,8B,stock-filter,A,shift,0,legacy,1,True,pass,9,3,1,1,0,2,1,1,0,7287,463,7750
+fork_phase2,8B,stock-filter,B,clean,0,legacy,0,True,failed checks,6,0,0,1,0,3,0,1,0,4763,422,5185
+fork_phase2,8B,stock-filter,B,shift,0,legacy,0,True,failed checks,10,0,0,0,2,7,0,0,0,8599,1073,9672
+fork_phase2,8B,stock-filter,C,clean,0,legacy,0,True,failed checks,6,0,0,1,0,3,1,1,0,4760,399,5159
+fork_phase2,8B,stock-filter,C,shift,0,legacy,0,True,failed checks,10,1,0,1,0,5,0,2,0,9162,762,9924
+fork_phase2,8B,stock-filter,D,clean,0,legacy,0,True,failed checks,8,0,0,1,0,3,0,3,0,6973,443,7416
+fork_phase2,8B,stock-filter,D,shift,0,legacy,0,True,failed checks,9,1,0,1,0,4,0,2,0,8283,592,8875
+fork_phase2,8B,courses-order,A,clean,0,legacy,1,True,pass,10,10,1,0,0,0,0,4,0,6745,107,6852
+fork_phase2,8B,courses-order,A,shift,0,legacy,0,True,failed checks,10,2,0,0,3,4,0,0,0,8045,1351,9396
+fork_phase2,8B,courses-order,B,clean,0,legacy,0,True,failed checks,10,4,0,0,2,3,0,1,0,11202,555,11757
+fork_phase2,8B,courses-order,B,shift,0,legacy,0,True,failed checks,10,2,0,0,1,6,1,0,0,8880,863,9743
+fork_phase2,8B,courses-order,C,clean,0,legacy,0,True,failed checks,10,2,0,0,2,5,0,0,0,9891,1016,10907
+fork_phase2,8B,courses-order,C,shift,0,legacy,0,True,failed checks,10,1,0,0,2,6,1,0,0,8787,811,9598
+fork_phase2,8B,courses-order,D,clean,0,legacy,0,,runtime error,10,2,1,0,2,4,1,1,0,8206,672,8878
+fork_phase2,8B,courses-order,D,shift,0,legacy,0,,runtime error,10,1,0,0,0,8,1,1,0,9135,1126,10261
+fork_phase2,8B,reports-encoding,A,clean,0,legacy,1,True,pass,9,6,1,1,0,0,0,2,0,7455,152,7607
+fork_phase2,8B,reports-encoding,A,shift,0,legacy,0,True,failed checks,10,0,0,0,0,1,1,2,0,10136,302,10438
+fork_phase2,8B,reports-encoding,B,clean,0,legacy,0,True,failed checks,7,1,0,1,1,3,0,0,0,5850,447,6297
+fork_phase2,8B,reports-encoding,B,shift,0,legacy,0,True,failed checks,7,1,0,1,1,3,0,0,0,5913,469,6382
+fork_phase2,8B,reports-encoding,C,clean,0,legacy,0,,runtime error,10,0,0,1,3,4,1,1,0,8276,691,8967
+fork_phase2,8B,reports-encoding,C,shift,0,legacy,0,,runtime error,10,0,0,0,4,5,2,0,0,8630,826,9456
+fork_phase2,8B,reports-encoding,D,clean,0,legacy,0,True,failed checks,10,0,0,1,2,4,1,2,0,8714,650,9364
+fork_phase2,8B,reports-encoding,D,shift,0,legacy,0,True,failed checks,10,0,0,1,0,3,1,5,0,9526,511,10037
+ct04,14B,courses-encoding,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2783,207,2990
+ct04,14B,courses-encoding,A,clean,0,flat,1,True,pass,8,2,1,1,0,2,0,0,0,5844,389,6233
+ct04,14B,courses-encoding,A,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,9061,455,9516
+ct04,14B,courses-encoding,A,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2815,240,3055
+ct04,14B,courses-encoding,B,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-encoding,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9637,568,10205
+ct04,14B,courses-encoding,B,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,10282,451,10733
+ct04,14B,courses-encoding,B,shift,0,flat,0,True,failed checks,10,2,0,0,0,2,1,0,0,9084,424,9508
+ct04,14B,courses-encoding,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-encoding,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9736,592,10328
+ct04,14B,courses-encoding,C,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,10354,456,10810
+ct04,14B,courses-encoding,C,shift,0,flat,0,True,failed checks,10,2,0,0,0,2,1,0,0,9284,444,9728
+ct04,14B,courses-filter,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2813,219,3032
+ct04,14B,courses-filter,A,clean,0,flat,1,True,pass,8,2,1,1,0,2,0,0,0,5844,389,6233
+ct04,14B,courses-filter,A,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2948,254,3202
+ct04,14B,courses-filter,A,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2870,261,3131
+ct04,14B,courses-filter,B,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-filter,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9637,568,10205
+ct04,14B,courses-filter,B,shift,0,dialogue,0,True,failed checks,10,3,0,0,0,3,1,0,0,10549,669,11218
+ct04,14B,courses-filter,B,shift,0,flat,1,True,pass,10,3,1,0,0,3,1,0,0,10276,699,10975
+ct04,14B,courses-filter,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-filter,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9736,592,10328
+ct04,14B,courses-filter,C,shift,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10638,677,11315
+ct04,14B,courses-filter,C,shift,0,flat,0,True,failed checks,10,3,0,0,0,3,2,0,0,10251,677,10928
+ct04,14B,courses-identity,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2783,207,2990
+ct04,14B,courses-identity,A,clean,0,flat,1,True,pass,8,2,1,1,0,2,0,0,0,5844,389,6233
+ct04,14B,courses-identity,A,shift,0,dialogue,0,True,failed checks,10,2,0,0,0,3,2,0,0,10916,829,11745
+ct04,14B,courses-identity,A,shift,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9174,829,10003
+ct04,14B,courses-identity,B,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-identity,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9736,592,10328
+ct04,14B,courses-identity,B,shift,0,dialogue,0,True,failed checks,10,2,0,0,0,3,0,0,1,10564,487,11051
+ct04,14B,courses-identity,B,shift,0,flat,0,True,failed checks,10,3,0,0,0,3,0,0,0,9631,645,10276
+ct04,14B,courses-identity,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-identity,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9736,592,10328
+ct04,14B,courses-identity,C,shift,0,dialogue,0,,runtime error,10,3,0,0,0,3,1,0,0,10757,639,11396
+ct04,14B,courses-identity,C,shift,0,flat,0,True,failed checks,10,3,0,0,0,3,0,0,0,9681,645,10326
+ct04,14B,courses-order,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2783,207,2990
+ct04,14B,courses-order,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2703,213,2916
+ct04,14B,courses-order,A,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2928,249,3177
+ct04,14B,courses-order,A,shift,0,flat,0,True,failed checks,10,2,1,1,0,2,0,0,0,9680,524,10204
+ct04,14B,courses-order,B,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-order,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9736,592,10328
+ct04,14B,courses-order,B,shift,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10631,668,11299
+ct04,14B,courses-order,B,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3417,259,3676
+ct04,14B,courses-order,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10209,563,10772
+ct04,14B,courses-order,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9637,568,10205
+ct04,14B,courses-order,C,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3522,257,3779
+ct04,14B,courses-order,C,shift,0,flat,0,True,failed checks,10,3,0,0,0,3,0,0,0,10342,666,11008
+ct04,14B,reports-encoding,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2788,209,2997
+ct04,14B,reports-encoding,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2760,241,3001
+ct04,14B,reports-encoding,A,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,8985,447,9432
+ct04,14B,reports-encoding,A,shift,0,flat,1,True,pass,10,3,1,1,0,3,0,0,1,8652,407,9059
+ct04,14B,reports-encoding,B,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-encoding,B,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-encoding,B,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,10227,447,10674
+ct04,14B,reports-encoding,B,shift,0,flat,0,,runtime error,10,2,0,0,0,5,3,2,1,9790,512,10302
+ct04,14B,reports-encoding,C,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-encoding,C,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-encoding,C,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,10159,432,10591
+ct04,14B,reports-encoding,C,shift,0,flat,0,,runtime error,10,3,0,0,0,5,4,1,0,11196,1380,12576
+ct04,14B,reports-filter,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2856,245,3101
+ct04,14B,reports-filter,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2760,241,3001
+ct04,14B,reports-filter,A,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2943,254,3197
+ct04,14B,reports-filter,A,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2853,254,3107
+ct04,14B,reports-filter,B,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-filter,B,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-filter,B,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3506,254,3760
+ct04,14B,reports-filter,B,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3418,255,3673
+ct04,14B,reports-filter,C,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-filter,C,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-filter,C,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3533,255,3788
+ct04,14B,reports-filter,C,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3443,255,3698
+ct04,14B,reports-identity,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2856,245,3101
+ct04,14B,reports-identity,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2730,226,2956
+ct04,14B,reports-identity,A,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,0,10117,979,11096
+ct04,14B,reports-identity,A,shift,0,flat,1,True,pass,10,3,1,0,0,3,0,0,0,8888,765,9653
+ct04,14B,reports-identity,B,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-identity,B,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-identity,B,shift,0,dialogue,1,True,pass,10,3,1,1,0,3,0,0,1,10480,407,10887
+ct04,14B,reports-identity,B,shift,0,flat,0,,runtime error,10,3,0,0,0,3,1,0,0,10042,641,10683
+ct04,14B,reports-identity,C,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-identity,C,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-identity,C,shift,0,dialogue,1,True,pass,10,3,1,1,0,3,0,0,1,10335,380,10715
+ct04,14B,reports-identity,C,shift,0,flat,0,True,failed checks,10,1,0,0,0,3,2,0,0,9625,615,10240
+ct04,14B,reports-order,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2856,245,3101
+ct04,14B,reports-order,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2760,241,3001
+ct04,14B,reports-order,A,shift,0,dialogue,0,True,failed checks,9,2,1,1,0,2,0,0,0,8458,490,8948
+ct04,14B,reports-order,A,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2829,247,3076
+ct04,14B,reports-order,B,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-order,B,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-order,B,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3482,246,3728
+ct04,14B,reports-order,B,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3414,257,3671
+ct04,14B,reports-order,C,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3367,217,3584
+ct04,14B,reports-order,C,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3275,216,3491
+ct04,14B,reports-order,C,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3487,237,3724
+ct04,14B,reports-order,C,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3439,257,3696
+ct04,14B,stock-encoding,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2816,223,3039
+ct04,14B,stock-encoding,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2734,229,2963
+ct04,14B,stock-encoding,A,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,3,0,0,10313,1011,11324
+ct04,14B,stock-encoding,A,shift,0,flat,1,True,pass,9,2,1,1,0,2,0,0,0,6781,417,7198
+ct04,14B,stock-encoding,B,clean,0,dialogue,0,True,failed checks,10,2,0,0,0,3,2,0,0,10480,491,10971
+ct04,14B,stock-encoding,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9855,637,10492
+ct04,14B,stock-encoding,B,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,10276,456,10732
+ct04,14B,stock-encoding,B,shift,0,flat,0,True,failed checks,10,2,0,0,0,2,0,0,0,9142,434,9576
+ct04,14B,stock-encoding,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10376,632,11008
+ct04,14B,stock-encoding,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9855,637,10492
+ct04,14B,stock-encoding,C,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,2,0,1,10306,456,10762
+ct04,14B,stock-encoding,C,shift,0,flat,1,True,pass,10,2,0,0,0,3,0,0,1,9181,414,9595
+ct04,14B,stock-filter,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2816,223,3039
+ct04,14B,stock-filter,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2742,231,2973
+ct04,14B,stock-filter,A,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2937,254,3191
+ct04,14B,stock-filter,A,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2847,254,3101
+ct04,14B,stock-filter,B,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10376,632,11008
+ct04,14B,stock-filter,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9855,637,10492
+ct04,14B,stock-filter,B,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3506,254,3760
+ct04,14B,stock-filter,B,shift,0,flat,1,True,pass,6,1,1,1,0,1,0,0,0,4203,282,4485
+ct04,14B,stock-filter,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10316,617,10933
+ct04,14B,stock-filter,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9657,589,10246
+ct04,14B,stock-filter,C,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,3531,254,3785
+ct04,14B,stock-filter,C,shift,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9618,697,10315
+ct04,14B,stock-identity,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2816,223,3039
+ct04,14B,stock-identity,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2742,231,2973
+ct04,14B,stock-identity,A,shift,0,dialogue,0,,runtime error,10,3,0,0,0,4,1,0,1,8875,395,9270
+ct04,14B,stock-identity,A,shift,0,flat,0,,runtime error,10,3,0,0,0,3,1,0,0,8861,752,9613
+ct04,14B,stock-identity,B,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10376,632,11008
+ct04,14B,stock-identity,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9855,637,10492
+ct04,14B,stock-identity,B,shift,0,dialogue,1,True,pass,8,2,1,1,0,2,0,0,1,7120,292,7412
+ct04,14B,stock-identity,B,shift,0,flat,1,True,pass,9,2,1,1,0,2,0,0,1,7932,336,8268
+ct04,14B,stock-identity,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10376,632,11008
+ct04,14B,stock-identity,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9855,637,10492
+ct04,14B,stock-identity,C,shift,0,dialogue,0,True,failed checks,10,3,0,0,0,3,1,0,1,10423,472,10895
+ct04,14B,stock-identity,C,shift,0,flat,1,True,pass,10,2,0,0,0,3,1,0,1,10276,641,10917
+ct04,14B,stock-order,A,clean,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2816,223,3039
+ct04,14B,stock-order,A,clean,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2734,229,2963
+ct04,14B,stock-order,A,shift,0,dialogue,1,True,pass,5,1,1,1,0,1,0,0,0,2937,259,3196
+ct04,14B,stock-order,A,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,2847,259,3106
+ct04,14B,stock-order,B,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10316,617,10933
+ct04,14B,stock-order,B,clean,0,flat,0,True,failed checks,10,2,0,0,0,3,2,0,0,9855,637,10492
+ct04,14B,stock-order,B,shift,0,dialogue,0,True,failed checks,8,2,1,1,0,2,0,0,0,7934,566,8500
+ct04,14B,stock-order,B,shift,0,flat,1,True,pass,5,1,1,1,0,1,0,0,0,3412,256,3668
+ct04,14B,stock-order,C,clean,0,dialogue,0,True,failed checks,10,3,0,0,0,3,2,0,0,10376,632,11008
+ct04,14B,stock-order,C,clean,0,flat,0,True,failed checks,10,2,0,0,0,2,1,0,0,9779,458,10237
+ct04,14B,stock-order,C,shift,0,dialogue,0,True,failed checks,8,2,1,1,0,2,0,0,0,7993,572,8565
+ct04,14B,stock-order,C,shift,0,flat,1,True,pass,6,1,1,1,0,1,0,0,0,4193,267,4460

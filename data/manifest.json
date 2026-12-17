@@ -1,0 +1,18 @@
+{
+  "history": {
+    "raw": "224cadefaab06cbf7aea7cf750e0570bb90c72acae429391051f38d347125f1a",
+    "rows": 580,
+    "sha256": "06f42549c1d99326cdb3b0b6182b275865a2c5ab75e37696b6b3eed2b51433d5"
+  },
+  "image": "sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34",
+  "interface": {
+    "raw": "12b24b47a2c170020b3209eacbd4da1d1ab0fde580fe425f74fdadeda384c9cd",
+    "rows": 144,
+    "sha256": "df8cdbf3d0f78c622eb69bee2f0ebee4c9581780b2e0f120c6a1afc7ebe75501"
+  },
+  "world": {
+    "context.py": "5bfdf21ec1c90ab5ef0df19372c2d78d696427edf40748e241c4f1d3f8af33f7",
+    "ext_fixtures.py": "cb410d75cc2c152e1e9610051b5cc6e5a15524978dd4fe1ecc4f2dbeb97ab7d8",
+    "fixtures.py": "49829b724ba7584997960b6516d7f5a6d52976471f1abb041b6784afd9343274"
+  }
+}

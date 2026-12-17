@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="342" viewBox="0 0 1000 342" role="img" aria-labelledby="t"><title id="t">需求变更后，哪些策略受消息格式影响？</title>
+<rect width="1000" height="342" rx="14" fill="#f4f7f9"/>
+<g font-family="Inter, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="30" y="43" text-anchor="start" font-size="25" font-weight="700" fill="#153347">需求变更后，哪些策略受消息格式影响？</text>
+<text x="30" y="74" text-anchor="start" font-size="17" font-weight="500" fill="#415b68">每个策略在同样的 12 个任务上比较，横轴为隐藏验收通过数。</text>
+<path d="M719 26l10 10 -10 10 -10 -10Z" stroke="#fff" stroke-width="2" fill="#a2451a"/>
+<text x="734" y="42" text-anchor="start" font-size="18" font-weight="600" fill="#a2451a">Flat</text>
+<circle cx="848" cy="36" r="8" stroke="#fff" stroke-width="2" fill="#006854"/>
+<text x="864" y="42" text-anchor="start" font-size="18" font-weight="600" fill="#006854">Dialogue</text>
+<line x1="30" y1="92" x2="970" y2="92" stroke="#d6e1e5" stroke-width="1"/>
+<text x="30" y="122" text-anchor="start" font-size="16" font-weight="600" fill="#415b68">上下文策略</text>
+<text x="838" y="122" text-anchor="start" font-size="16" font-weight="600" fill="#415b68">变化</text>
+<line x1="227.0" y1="131" x2="227.0" y2="286" stroke="#d6e1e5" stroke-width="1"/>
+<text x="227.0" y="119" text-anchor="middle" font-size="16" font-weight="500" fill="#415b68">0</text>
+<line x1="316.1666666666667" y1="131" x2="316.1666666666667" y2="286" stroke="#d6e1e5" stroke-width="1"/>
+<text x="316.1666666666667" y="119" text-anchor="middle" font-size="16" font-weight="500" fill="#415b68">2</text>
+<line x1="405.33333333333337" y1="131" x2="405.33333333333337" y2="286" stroke="#d6e1e5" stroke-width="1"/>
+<text x="405.33333333333337" y="119" text-anchor="middle" font-size="16" font-weight="500" fill="#415b68">4</text>
+<line x1="494.5" y1="131" x2="494.5" y2="286" stroke="#d6e1e5" stroke-width="1"/>
+<text x="494.5" y="119" text-anchor="middle" font-size="16" font-weight="500" fill="#415b68">6</text>
+<line x1="583.6666666666667" y1="131" x2="583.6666666666667" y2="286" stroke="#d6e1e5" stroke-width="1"/>
+<text x="583.6666666666667" y="119" text-anchor="middle" font-size="16" font-weight="500" fill="#415b68">8</text>
+<line x1="672.8333333333333" y1="131" x2="672.8333333333333" y2="286" stroke="#d6e1e5" stroke-width="1"/>
+<text x="672.8333333333333" y="119" text-anchor="middle" font-size="16" font-weight="500" fill="#415b68">10</text>
+<line x1="762.0" y1="131" x2="762.0" y2="286" stroke="#d6e1e5" stroke-width="1"/>
+<text x="762.0" y="119" text-anchor="middle" font-size="16" font-weight="500" fill="#415b68">12</text>
+<text x="30" y="163" text-anchor="start" font-size="19" font-weight="600" fill="#153347">A  普通摘要</text>
+<line x1="628.25" y1="156" x2="449.91666666666663" y2="156" stroke="#88a2b3" stroke-width="4"/>
+<path d="M628.25 146l10 10 -10 10 -10 -10Z" stroke="#fff" stroke-width="2" fill="#a2451a"/>
+<circle cx="449.91666666666663" cy="156" r="8" stroke="#fff" stroke-width="2" fill="#006854"/>
+<text x="827" y="163" text-anchor="end" font-size="19" font-weight="650" fill="#a2451a">9</text>
+<text x="848" y="162" text-anchor="middle" font-size="18" font-weight="500" fill="#415b68">→</text>
+<text x="868" y="163" text-anchor="start" font-size="19" font-weight="650" fill="#006854">5</text>
+<text x="966" y="162" text-anchor="end" font-size="16" font-weight="600" fill="#153347">-4</text>
+<text x="30" y="217" text-anchor="start" font-size="19" font-weight="600" fill="#153347">B  结构化记忆</text>
+<line x1="539.0833333333333" y1="210" x2="449.91666666666663" y2="210" stroke="#88a2b3" stroke-width="4"/>
+<path d="M539.0833333333333 200l10 10 -10 10 -10 -10Z" stroke="#fff" stroke-width="2" fill="#a2451a"/>
+<circle cx="449.91666666666663" cy="210" r="8" stroke="#fff" stroke-width="2" fill="#006854"/>
+<text x="827" y="217" text-anchor="end" font-size="19" font-weight="650" fill="#a2451a">7</text>
+<text x="848" y="216" text-anchor="middle" font-size="18" font-weight="500" fill="#415b68">→</text>
+<text x="868" y="217" text-anchor="start" font-size="19" font-weight="650" fill="#006854">5</text>
+<text x="966" y="216" text-anchor="end" font-size="16" font-weight="600" fill="#153347">-2</text>
+<text x="30" y="271" text-anchor="start" font-size="19" font-weight="600" fill="#153347">C  失效标记</text>
+<line x1="449.91666666666663" y1="264" x2="449.91666666666663" y2="264" stroke="#88a2b3" stroke-width="4"/>
+<path d="M449.91666666666663 247l10 10 -10 10 -10 -10Z" stroke="#fff" stroke-width="2" fill="#a2451a"/>
+<circle cx="449.91666666666663" cy="271" r="8" stroke="#fff" stroke-width="2" fill="#006854"/>
+<text x="827" y="271" text-anchor="end" font-size="19" font-weight="650" fill="#a2451a">5</text>
+<text x="848" y="270" text-anchor="middle" font-size="18" font-weight="500" fill="#415b68">→</text>
+<text x="868" y="271" text-anchor="start" font-size="19" font-weight="650" fill="#006854">5</text>
+<text x="966" y="270" text-anchor="end" font-size="16" font-weight="600" fill="#153347">0</text>
+<line x1="30" y1="295" x2="970" y2="295" stroke="#d6e1e5" stroke-width="1"/>
+<text x="30" y="324" text-anchor="start" font-size="16" font-weight="500" fill="#415b68">Qwen3-14B  ·  C 组通过数相同，逐题对照却有 3 个改对、3 个退步。</text>
+</g></svg>

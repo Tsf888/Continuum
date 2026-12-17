@@ -1,0 +1,7 @@
+arm,branch,flat,dialogue,gained,lost,unchanged,gains,losses
+A,clean,12,12,0,0,12,,
+A,shift,9,5,1,5,6,courses-order,courses-encoding reports-encoding reports-identity reports-order stock-encoding
+B,clean,4,4,0,0,12,,
+B,shift,7,5,1,3,8,reports-identity,courses-filter courses-order stock-order
+C,clean,4,4,0,0,12,,
+C,shift,5,5,3,3,6,courses-order reports-identity stock-filter,stock-encoding stock-identity stock-order

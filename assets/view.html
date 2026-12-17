@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Continuum · 实验对照</title><style>
+:root{--fg:#152d3c;--sub:#486173;--line:#d6e0e6;--paper:#f4f7f9;--brand:#006854;--pale:#e1f2eb;--bad:#a6421c;--good:#05664c}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);background:var(--paper);font:15px/1.65 -apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#122c3d;color:white}main,.nav{width:min(1120px,92vw);margin:auto}.nav,.row,.menu,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.nav,.between{justify-content:space-between}.nav{padding:16px 0;font-size:14px}.nav b{font-size:18px}.nav span{color:#bdd0dc;margin-left:12px}.nav a{color:white;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,3.5vw,42px);line-height:1.26;text-wrap:balance;margin:8px 0 12px;letter-spacing:-1px}
+h2{font-size:clamp(20px,2.3vw,27px);letter-spacing:-.4px;margin:3px 0 6px}h3{font-size:17px}
+.tag{font:650 13px/1.6 ui-monospace,monospace;letter-spacing:1px;color:var(--brand)}section{margin:28px 0}
+p,small,.sub{color:var(--sub)}p{line-height:1.7}.sub,small{font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}.three{grid-template-columns:repeat(3,1fr)}.card{background:white;border:1px solid var(--line);padding:19px 21px;border-radius:14px;min-width:0}
+.kpi{font-weight:690;font-size:clamp(25px,3vw,34px);letter-spacing:-.5px;color:var(--brand);margin:4px 0}.notice{border-radius:10px;background:var(--pale);padding:14px 16px;margin:14px 0;overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit;font-size:14px;border:1px solid #bacad4;border-radius:8px;padding:8px 10px;max-width:100%;min-width:0;line-height:1.5;background:white}select,button{cursor:pointer}button:hover{border-color:var(--brand)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e9ae54}button:disabled{opacity:.55;cursor:default}
+.tabs button{color:var(--brand)}.tabs{margin:12px 0;gap:7px}label{flex:1 1 140px;color:var(--sub);font-size:13px;display:flex;flex-direction:column;gap:4px}.menu{align-items:end}.selectrow{margin-top:14px}#pick{flex:1 1 390px}#count{font-size:13px}.chip{background:#e0f4eb;border-radius:6px;padding:3px 8px;color:var(--good);font-size:13px;font-weight:600}.fail{color:var(--bad);background:#fff0e8}
+.chiprow{padding:10px 0}.turn{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);align-items:baseline}.turn>div{min-width:0;overflow-wrap:anywhere}.turn strong{font-family:ui-monospace,monospace}.turn span{color:var(--sub);font-size:13px}.num{font:12px ui-monospace,monospace;color:var(--sub)}
+pre,code{font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}pre{background:#f3f6fa;border:1px solid #dfebf3;padding:12px;white-space:pre-wrap;font-size:13px;line-height:1.5;border-radius:7px;max-height:370px;overflow:auto}
+details{margin:7px 0}summary{cursor:pointer;color:var(--brand);font-size:14px}footer{margin-top:30px;border-top:1px solid var(--line);padding:18px 0 36px;color:var(--sub);font-size:13px}.bar{display:flex;align-items:center;gap:9px;margin-top:8px}.bar span{font-size:13px;min-width:72px;color:var(--sub)}.bar i{height:8px;background:var(--brand);border-radius:4px;display:block}.bar b{font-size:14px}.track{flex:1;background:#e9eff4;border-radius:4px}
+.list{overflow:auto}.list table{width:100%;white-space:nowrap;border-collapse:collapse;font-size:14px;text-align:left}.list th,.list td{padding:6px 10px;border-bottom:1px solid var(--line)}
+@media(max-width:740px){.grid{grid-template-columns:1fr}.card{padding:15px}.menu label{flex-basis:44%}button{padding:8px 9px}.nav span{display:none}.tabs button{font-size:13px}.three{gap:8px}.three .card{padding:12px 14px}section{margin:21px 0}.kpi{line-height:1.3}.three .card h3{font-size:15px}}
+</style></head>
+<body><header><div class="nav"><div><b>Continuum</b><span>实验对照　/　离线查看</span></div><a href="https://github.com/Tsf888/Continuum" rel="noreferrer">GitHub ↗</a></div></header>
+<main><section><div class="tag">QWEN3-14B　/　历史组织与需求变更</div>
+<h1>换成多轮对话，智能体更会改代码吗？</h1><p>固定一套 14B 模型与工具，对同样的 12 个维护场景分别使用三种记忆策略。比较将历史拼进一条消息，或按助手动作和工具反馈组织成多轮消息。</p><div class="grid" id="stats"></div>
+<div class="notice">同一基础模块下的原需求提示重复出现。图中分母统计执行条件，不能当作独立仓库数。每步只向模型展示当前可见的信息，隐藏验收在轨迹结束后执行。</div></section>
+<section><div class="tag">逐步执行　/　72 对分支</div><h2>从公开测试追到最终源码</h2>
+<p>默认案例中，公开测试通过后，隐藏用例依然出现排序错误。对照两个版本的 batch.py，观察它们如何处理同值排序。</p>
+<div class="tabs"><button data-key="stock-order/C/shift">排序反例</button><button data-key="courses-encoding/A/shift">重复写入</button><button data-key="reports-identity/C/shift">多轮改对</button><button data-key="reports-order/A/clean">保持原需求</button></div>
+<div class="menu"><label>模块<select id="module"><option value="">全部</option><option>reports</option><option>stock</option><option>courses</option></select></label>
+<label>策略<select id="strategy"><option value="">全部策略</option><option value="A">A 普通摘要</option><option value="B">B 结构化记忆</option><option value="C">C 失效标记</option></select></label>
+<label>分支<select id="branch"><option value="">所有分支</option><option value="clean">clean 原需求</option><option value="shift">shift 需求变化</option></select></label>
+<label>结果<select id="res"><option value="">全部结果</option><option value="gain">多轮改对</option><option value="loss">多轮退步</option><option value="fail">都失败</option><option value="pub">公开曾通过，最终失败</option></select></label></div>
+
+<div class="row selectrow"><select id="pick" aria-label="任务"></select><span id="count"></span><button id="prev">上一条</button><button id="next">下一条</button></div>
+<div class="notice" id="context"></div><div class="grid" id="detail"></div></section>
+<footer>本页只读取内嵌的合成实验记录。筛选不会执行模型生成的代码，不需要 GPU 或网络。</footer></main>
+<script type="application/json" id="data">@@DATA@@</script><script>
+const $=id=>document.getElementById(id),data=JSON.parse($('data').textContent),C=data.cases,keys=Object.keys(C),val=id=>$(id).value,put=(id,v)=>$(id).value=v,html=(id,v)=>$(id).innerHTML=v;
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const option=(id,items)=>$(id).replaceChildren(...items.map(([k,l])=>new Option(l,k)));
+const pill=ok=>'<span class="chip '+(ok?'':'fail')+'">'+(ok?'通过':'未通过')+'</span>';
+const bar=(l,n,N)=>'<div class="bar"><span>'+l+'</span><div class="track"><i style="width:'+(100*n/N)+'%"></i></div><b>'+n+'/'+N+'</b></div>';
+function refresh(key){
+ const list=keys.filter(k=>allow(C[k]));const cur=key||val('pick');option('pick',list.map(k=>[k,title(k,C[k])]));
+ if(list.includes(cur))put('pick',cur);draw();
+}
+function draw(){
+ const p=$('pick'),i=p.selectedIndex,n=p.options.length,k=p.value;
+ $('count').textContent=i>=0?(i+1)+' / '+n:'0 条';
+ $('prev').disabled=i<=0;$('next').disabled=i<0||i>=n-1;
+ if(!k){html('context','没有符合条件的轨迹，请调整筛选。');html('detail','');return}
+ const r=C[k];html('context',context(r));html('detail',arms.map(a=>card(a,r[a],r)).join(''))
+}
+function jump(k){for(let x of document.querySelectorAll('.menu select'))x.selectedIndex=0;refresh(k)}
+function start(){
+ document.querySelectorAll('.menu select').forEach(i=>i.onchange=()=>refresh());
+ document.querySelectorAll('[data-key]').forEach(i=>i.onclick=()=>jump(i.dataset.key));
+ $('pick').onchange=draw;
+ $('prev').onclick=()=>{$('pick').selectedIndex--;draw()};$('next').onclick=()=>{$('pick').selectedIndex++;draw()};
+ jump(document.querySelector('[data-key]').dataset.key)
+}
+const arms=['flat','dialogue'],names={flat:'单轮拼接',dialogue:'多轮消息'};
+function allow(r){const l=r.flat.grade.pass,b=r.dialogue.grade.pass;
+ return (!val('module')||r.task.startsWith(val('module')))&&(!val('branch')||r.branch===val('branch'))&&(!val('strategy')||r.arm===val('strategy'))&&(!val('res')||({gain:!l&&b,loss:l&&!b,fail:!l&&!b,pub:arms.some(k=>r[k].stats.public_pass&&!r[k].grade.pass)})[val('res')])}
+const title=(k,r)=>r.task+' · '+r.arm+' · '+r.branch+'　'+arms.map(a=>r[a].grade.pass?'通过':'失败').join(' / ');
+const code=(label,t)=>'<details><summary>'+esc(label)+'</summary><pre>'+esc(t)+'</pre></details>';
+function context(r){return '<strong>'+esc(r.task)+' · '+r.arm+' · '+r.branch+'</strong><p>'+esc(r.change)+'</p>'+code('检查起始 policy.py',r.init['policy.py'])}
+function card(k,v,r){let y=v.stats,h=v.grade;return '<article class="card"><div class="row between"><h3>'+names[k]+'</h3>'+pill(h.pass)+'</div><div class="chiprow sub">'+y.steps+' 步 · '+y.tests+' 次公开测试 · '+y.noop+' 次内容未变的写入</div>'+
+ '<h3>独立验收　'+(h.cases?(h.cases-h.failed)+' / '+h.cases:esc(h.reason||'未通过'))+'</h3>'+
+ code('最终 batch.py',v.files['batch.py'])+code('最终 policy.py',v.files['policy.py'])+
+ v.steps.map((s,i)=>{const e=s.event;const verdict=e.tool==='test'?(e.result.pass?' · 公开通过':' · 公开未通过'):'';
+ return '<div class="turn"><div class="num">'+(i+1)+'</div><div><strong>'+esc(e.tool||'拒绝')+' '+esc(e.path||'')+'</strong>'+verdict+code('原答与工具返回',s.output+'\n\n'+JSON.stringify(e,null,2))+'</div></div>'}).join('')+'</article>'}
+html('stats',arms.map(k=>{let row=data.summary.find(x=>x.format===k);return '<div class="card"><h3>'+names[k]+'　/　'+k+'</h3><div class="kpi">'+row.shift_ok+' / 36 <small>需求变更后通过</small></div>'+bar('原需求',row.clean_ok,36)+bar('双支通过',row.both,36)+'<p>'+row.noop_writes+' 次无变化写入 · '+Math.round(row.tokens_per_success).toLocaleString()+' Token / 成功</p></div>'}).join(''));
+
+start()</script></body></html>
